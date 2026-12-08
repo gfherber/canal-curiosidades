@@ -1,0 +1,88 @@
+{
+  "titulo": "5 fatos do espaço que parecem mentira",
+  "arquivo": "curiosidades-espaco",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido, tom de quem conta um segredo absurdo pra um amigo, com suspense antes das revelações."
+  },
+  "legenda": {
+    "duzentos e quarenta e três": "243",
+    "duzentos e vinte e cinco": "225",
+    "oito minutos e vinte segundos": "8min 20s"
+  },
+  "impacto": "agora",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "Existe um planeta onde o ano acaba antes do dia.",
+        "E esse nem é o fato mais estranho dessa lista."
+      ]
+    },
+    {
+      "id": "venus",
+      "numero": "5",
+      "nome": "VÊNUS",
+      "cor": "#ffb347",
+      "falas": [
+        "Número cinco: Vênus.",
+        "Ele leva duzentos e quarenta e três dias pra girar uma única vez.",
+        "Só que o ano lá dura duzentos e vinte e cinco.",
+        "Você faria aniversário antes do planeta terminar o giro."
+      ]
+    },
+    {
+      "id": "saturno",
+      "numero": "4",
+      "nome": "SATURNO",
+      "cor": "#ffe08a",
+      "falas": [
+        "Número quatro: Saturno boia.",
+        "Ele é gigante, mas é menos denso que a água.",
+        "Se existisse uma banheira grande o suficiente, ele flutuaria igual a um patinho de borracha."
+      ]
+    },
+    {
+      "id": "netuno",
+      "numero": "3",
+      "nome": "NETUNO",
+      "cor": "#55b7ff",
+      "falas": [
+        "Número três: chuva de diamante.",
+        "Dentro de Netuno, a pressão é tão absurda que esmaga o carbono.",
+        "E os cientistas acreditam que ele cai em forma de diamante."
+      ]
+    },
+    {
+      "id": "neutron",
+      "numero": "2",
+      "nome": "ESTRELA DE NÊUTRONS",
+      "cor": "#b49bff",
+      "falas": [
+        "Número dois: a estrela de nêutrons.",
+        "Ela pesa mais que o Sol, mas tem o tamanho de uma cidade.",
+        "Um cubinho de açúcar dela pesaria o mesmo que todas as pessoas da Terra juntas."
+      ]
+    },
+    {
+      "id": "sol",
+      "numero": "1",
+      "nome": "O SOL",
+      "cor": "#ff8a3d",
+      "falas": [
+        "E o número um vai te deixar paranoico.",
+        "A luz do Sol demora oito minutos e vinte segundos pra chegar aqui.",
+        "Então, se ele sumisse agora, você ainda veria ele brilhando no céu.",
+        "E ninguém na Terra teria como saber."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Qual te deixou mais chocado?",
+        "Comenta o número."
+      ]
+    }
+  ]
+}

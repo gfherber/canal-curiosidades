@@ -1,0 +1,7 @@
+numpy
+scipy
+soundfile
+playwright
+imageio-ffmpeg
+kokoro-onnx
+faster-whisper
