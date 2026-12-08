@@ -133,8 +133,6 @@ def publicar(nome, R, mp4):
         d = json.loads(f.read_text()); d['redes'][rede] = {'id': r['post']['id'], 'modo': CFG['modo'], 'quando': '' if ras else quando}; f.write_text(json.dumps(d, indent=2), 'utf-8')
 
 if __name__ == '__main__':
-    if not ENSAIO and os.environ.get('GITHUB_EVENT_NAME') == 'schedule' and not CFG['ligado']:
-        print('Desligado em ugc/config.json'); sys.exit(0)
     if not ENSAIO and not CHAVE: sys.exit('::error::Falta o secret GEMINI_UGC_KEY')
     fila = [p for p in sorted((UGC / 'videos').iterdir()) if (p / 'roteiro.json').is_file() and not (EST / f'{p.name}.json').exists()]
     if not fila: print('::notice::Fila vazia'); sys.exit(0)
