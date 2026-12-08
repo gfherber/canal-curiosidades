@@ -1,0 +1,39 @@
+{
+  "titulo": "Preta por fora, vermelha por dentro",
+  "produto": "deckbox",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Jovem brasileiro falando com um amigo num vídeo de TikTok. Português do Brasil, ritmo rápido, animado e natural, sem voz de locutor."
+  },
+  "legenda": {
+    "cem": "100"
+  },
+  "post": "Preto e vermelho combina com qual deck teu? 👀 #magicthegathering #commander #mtgbrasil #deckbox #tcg",
+  "cenas": [
+    {
+      "id": "a",
+      "falas": [
+        "Por fora parece uma caixinha preta normal. Mas espera eu abrir."
+      ],
+      "segundos": 5,
+      "imagem": "Sentada à mesa, com a deck box fechada na palma da mão estendida pra câmera, sorriso de suspense.",
+      "movimento": "Ele segura a caixa na palma e chega mais perto da câmera."
+    },
+    {
+      "id": "b",
+      "falas": [
+        "Toda vermelha por dentro, macia, com espaço pra mais de cem cartas com sleeve."
+      ],
+      "segundos": 5,
+      "imagem": "Close da deck box aberta na mão, interior vermelho bem visível, com cartas de verso preto liso dentro.",
+      "movimento": "A mão gira a caixa aberta devagar, mostrando o interior."
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Combina com qual deck teu?"
+      ]
+    }
+  ]
+}

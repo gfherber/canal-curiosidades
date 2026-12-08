@@ -1,0 +1,10 @@
+{
+  "ligado": false,
+  "modo": "so_video",
+  "limite_usd_mes": 9,
+  "modelo_imagem": "gemini-nano-banana-2.1",
+  "modelo_video": "gemini-omni-1.2-flash",
+  "usd_imagem": 0.034,
+  "usd_segundo": 0.07,
+  "pessoa": "Homem brasileiro fictício de uns 28 anos, pele morena clara, cabelo preto curto e liso, sem barba, sem óculos, moletom cinza liso. Rosto comum, que não lembre nenhuma pessoa famosa."
+}

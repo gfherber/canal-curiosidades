@@ -1,0 +1,39 @@
+{
+  "titulo": "Teu deck na mochila",
+  "produto": "deckbox",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Jovem brasileiro falando com um amigo num vídeo de TikTok. Português do Brasil, ritmo rápido, animado e natural, sem voz de locutor."
+  },
+  "legenda": {
+    "cem": "100"
+  },
+  "post": "Como o teu deck viaja? Conta aí 👇 #magicthegathering #commander #mtgbrasil #deckbox #tcg",
+  "cenas": [
+    {
+      "id": "a",
+      "falas": [
+        "O jeito mais rápido de estragar uma carta cara? Jogar o deck solto na mochila."
+      ],
+      "segundos": 5,
+      "imagem": "Em pé ao lado de uma mochila preta aberta sobre a cama, segurando a deck box fechada, olhando pra câmera.",
+      "movimento": "Ele balança a cabeça sorrindo e mostra a deck box pra câmera."
+    },
+    {
+      "id": "b",
+      "falas": [
+        "Essa aqui tem estrutura firme, fecha com ímã e o material aguenta respingo."
+      ],
+      "segundos": 5,
+      "imagem": "Close das mãos colocando a deck box fechada dentro de uma mochila preta.",
+      "movimento": "As mãos colocam a caixa dentro da mochila com calma."
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Como é que tu leva o teu deck? Conta aí."
+      ]
+    }
+  ]
+}

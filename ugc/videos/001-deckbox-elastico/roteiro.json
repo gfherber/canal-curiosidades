@@ -1,0 +1,39 @@
+{
+  "titulo": "Deck preso com elástico?",
+  "produto": "deckbox",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Jovem brasileiro falando com um amigo num vídeo de TikTok. Português do Brasil, ritmo rápido, animado e natural, sem voz de locutor."
+  },
+  "legenda": {
+    "cem": "100"
+  },
+  "post": "Marca o amigo que ainda usa elástico no deck 😅 #magicthegathering #commander #mtgbrasil #deckbox #tcg",
+  "cenas": [
+    {
+      "id": "a",
+      "falas": [
+        "Se tu ainda guarda teu deck com elástico, para tudo e olha isso aqui."
+      ],
+      "segundos": 5,
+      "imagem": "Sentada numa mesa de jogo em casa, segurando a deck box fechada na altura do peito, perto da câmera, com cara de surpresa.",
+      "movimento": "Ele aproxima a deck box fechada da câmera e aponta pra ela com a outra mão."
+    },
+    {
+      "id": "b",
+      "falas": [
+        "Cabe mais de cem cartas com sleeve, é forrada por dentro e a aba fecha com ímã."
+      ],
+      "segundos": 5,
+      "imagem": "Close das mãos abrindo a deck box sobre um playmat liso. Aparece o interior vermelho com cartas de verso preto liso dentro. Rosto fora do quadro.",
+      "movimento": "As mãos inclinam a caixa devagar e fecham a aba."
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Marca aquele amigo que vive perdendo carta."
+      ]
+    }
+  ]
+}
