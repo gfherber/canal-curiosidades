@@ -1,0 +1,76 @@
+{
+  "titulo": "A sonda que já está a um dia-luz da Terra",
+  "arquivo": "sonda-um-dia-luz",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido, tom de quem conta uma história incrível pra um amigo, com pausa de suspense antes dos números."
+  },
+  "legenda": {
+    "mil novecentos e setenta e sete": "1977",
+    "sessenta e um mil": "61 mil",
+    "dois mil e doze": "2012",
+    "vinte e seis bilhões": "26 bilhões",
+    "vinte e quatro horas": "24 horas",
+    "cinquenta e cinco": "55",
+    "Voyager um": "Voyager 1",
+    "cinco de setembro": "5 de setembro",
+    "dezoito de novembro": "18 de novembro",
+    "dois mil e vinte e seis": "2026"
+  },
+  "impacto": "dia-luz",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "Tem uma máquina humana tão longe que até a luz leva um dia inteiro pra chegar nela.",
+        "Olha essa história."
+      ]
+    },
+    {
+      "id": "lancamento",
+      "falas": [
+        "É a sonda Voyager um.",
+        "Ela saiu da Terra em cinco de setembro de mil novecentos e setenta e sete e nunca mais parou.",
+        "Voa a uns sessenta e um mil quilômetros por hora."
+      ]
+    },
+    {
+      "id": "fronteira",
+      "falas": [
+        "Em dois mil e doze, ela furou a bolha de vento que o Sol sopra em volta dele.",
+        "Virou o primeiro objeto humano no espaço entre as estrelas."
+      ]
+    },
+    {
+      "id": "luzdia",
+      "falas": [
+        "E em dezoito de novembro de dois mil e vinte e seis, ela chegou a um dia-luz da Terra.",
+        "São quase vinte e seis bilhões de quilômetros.",
+        "Um sinal daqui leva vinte e quatro horas pra chegar lá.",
+        "Um oi mandado agora só teria resposta daqui a dois dias."
+      ]
+    },
+    {
+      "id": "sinal",
+      "falas": [
+        "E o rádio dela tem a força da lâmpada de uma geladeira.",
+        "O sinal chega aqui tão fraco que só antenas gigantes escutam."
+      ]
+    },
+    {
+      "id": "disco",
+      "falas": [
+        "E ela leva um disco dourado, com música, sons da Terra e saudações em cinquenta e cinco línguas.",
+        "Um recado pra quem achar ela um dia."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Quantas línguas você fala?",
+        "Comenta o número."
+      ]
+    }
+  ]
+}
