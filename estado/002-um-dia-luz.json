@@ -1,0 +1,22 @@
+{
+  "tag": "video-002-um-dia-luz",
+  "duracao": 59.154,
+  "voz": "gemini",
+  "redes": {
+    "tiktok": {
+      "id": "6b19613251d9b0f27b3fa0b5",
+      "modo": "agendado",
+      "quando": "2026-12-09T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b196132c6653585cd5cf59f",
+      "modo": "agendado",
+      "quando": "2026-12-09T21:30:00Z"
+    },
+    "youtube": {
+      "id": "6b196132c6653585cd5cf5d0",
+      "modo": "agendado",
+      "quando": "2026-12-09T21:30:00Z"
+    }
+  }
+}
