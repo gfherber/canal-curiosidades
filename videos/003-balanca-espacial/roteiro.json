@@ -1,0 +1,81 @@
+{
+  "titulo": "Quanto a balança marcaria em cada mundo",
+  "arquivo": "balanca-espacial",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e animado, tom de quem faz uma comparação divertida com um amigo, com pausa de suspense antes de cada número."
+  },
+  "legenda": {
+    "sessenta quilos": "60 quilos",
+    "quatro quilos": "4 quilos",
+    "dez quilos": "10 quilos",
+    "vinte e três": "23",
+    "cento e quarenta quilos": "140 quilos",
+    "vinte e oito vezes": "28 vezes",
+    "zero vírgula trinta e oito": "0,38"
+  },
+  "impacto": "Sol",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "Uma pessoa de sessenta quilos subiria numa balança no Sol e veria mais de uma tonelada e meia.",
+        "Bora levar essa mesma balança pra passear pelo Sistema Solar."
+      ]
+    },
+    {
+      "id": "regra",
+      "falas": [
+        "Primeiro, um detalhe.",
+        "Seu corpo continua igualzinho em todo lugar.",
+        "O que muda é a força com que cada mundo te puxa pra baixo."
+      ]
+    },
+    {
+      "id": "plutao",
+      "falas": [
+        "Em Plutão, a balança marcaria menos de quatro quilos.",
+        "Um pulo e você ficaria um tempão flutuando antes de cair."
+      ]
+    },
+    {
+      "id": "lua",
+      "falas": [
+        "Na Lua, uns dez quilos.",
+        "Por isso os astronautas andavam lá dando pulinhos, igual canguru."
+      ]
+    },
+    {
+      "id": "marte",
+      "falas": [
+        "Em Marte, uns vinte e três.",
+        "Daria pra carregar mais que o dobro de peso sem cansar."
+      ]
+    },
+    {
+      "id": "jupiter",
+      "falas": [
+        "Agora Júpiter.",
+        "Ele nem tem chão, então a conta é feita lá no alto das nuvens.",
+        "A balança pularia pra uns cento e quarenta quilos.",
+        "Levantar da cama ia virar treino."
+      ]
+    },
+    {
+      "id": "sol",
+      "falas": [
+        "E no Sol, a gravidade é vinte e oito vezes a da Terra.",
+        "Mais de uma tonelada e meia.",
+        "Claro que nada sobreviveria lá, mas é essa a força que ele faz."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "E você, quanto pesaria em Marte?",
+        "Multiplica seu peso por zero vírgula trinta e oito e comenta o número."
+      ]
+    }
+  ]
+}
