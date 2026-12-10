@@ -1,0 +1,22 @@
+{
+  "tag": "video-003-balanca-espacial",
+  "duracao": 64.583,
+  "voz": "gemini",
+  "redes": {
+    "tiktok": {
+      "id": "6b1a6a4ff8bdb4a1b1c4bc8d",
+      "modo": "agendado",
+      "quando": "2026-12-10T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b1a6a505249862a5491d6b0",
+      "modo": "agendado",
+      "quando": "2026-12-10T21:30:00Z"
+    },
+    "youtube": {
+      "id": "6b1a6a50f8bdb4a1b1c4bfa7",
+      "modo": "agendado",
+      "quando": "2026-12-10T21:30:00Z"
+    }
+  }
+}
