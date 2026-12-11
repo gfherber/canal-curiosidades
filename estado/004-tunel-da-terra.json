@@ -1,0 +1,22 @@
+{
+  "tag": "video-004-tunel-da-terra",
+  "duracao": 65.588,
+  "voz": "gemini",
+  "redes": {
+    "tiktok": {
+      "id": "6b1bbb9e60700427ded201b9",
+      "modo": "agendado",
+      "quando": "2026-12-11T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b1bbba0fed779e3434772a5",
+      "modo": "agendado",
+      "quando": "2026-12-11T21:30:00Z"
+    },
+    "youtube": {
+      "id": "6b1bbba2e7ce130975e55075",
+      "modo": "agendado",
+      "quando": "2026-12-11T21:30:00Z"
+    }
+  }
+}
