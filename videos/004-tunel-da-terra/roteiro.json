@@ -1,0 +1,82 @@
+{
+  "titulo": "E se você pulasse num túnel que atravessa a Terra",
+  "arquivo": "tunel-da-terra",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e animado, tom de quem imagina uma aventura maluca com um amigo, com pausa de suspense antes de cada número."
+  },
+  "legenda": {
+    "quarenta minutos": "40 minutos",
+    "doze quilômetros": "12 quilômetros",
+    "seis mil": "6 mil",
+    "oito quilômetros por segundo": "8 km por segundo",
+    "cinco mil graus": "5 mil graus",
+    "Trinta e oito minutos": "38 minutos"
+  },
+  "impacto": "centro",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "E se você pulasse num buraco que atravessa a Terra inteira?",
+        "Você chegaria do outro lado em menos de quarenta minutos.",
+        "Mas a viagem tem pegadinhas."
+      ]
+    },
+    {
+      "id": "buraco",
+      "falas": [
+        "O buraco mais fundo já cavado tem só uns doze quilômetros.",
+        "Até o centro da Terra são mais de seis mil."
+      ]
+    },
+    {
+      "id": "polo",
+      "falas": [
+        "E o túnel teria que ir de um polo ao outro.",
+        "Em qualquer outro lugar, o giro da Terra te jogaria contra a parede.",
+        "E sem ar lá dentro, senão o atrito te freia."
+      ]
+    },
+    {
+      "id": "queda",
+      "falas": [
+        "Agora sim, você pula.",
+        "Na queda inteira você flutua sem peso, igual astronauta.",
+        "E vai cada vez mais rápido."
+      ]
+    },
+    {
+      "id": "centro",
+      "falas": [
+        "No centro, você passa a mais de oito quilômetros por segundo.",
+        "E ali faz mais de cinco mil graus, quase a temperatura da superfície do Sol.",
+        "Nenhum material conhecido continua sólido nesse calor."
+      ]
+    },
+    {
+      "id": "saida",
+      "falas": [
+        "Depois do centro, a gravidade te freia.",
+        "Você sobe cada vez mais devagar e para bem na borda.",
+        "Trinta e oito minutos depois do pulo."
+      ]
+    },
+    {
+      "id": "volta",
+      "falas": [
+        "E se ninguém te segurar?",
+        "Você cai de novo e volta pro ponto de partida.",
+        "Ida e volta, pra sempre."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Quantas viagens você aguentaria nesse vai e vem?",
+        "Comenta o número."
+      ]
+    }
+  ]
+}
