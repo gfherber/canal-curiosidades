@@ -1,0 +1,89 @@
+{
+  "titulo": "5 segredos da Lua que quase ninguém sabe",
+  "arquivo": "segredos-da-lua",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e animado, tom de quem conta segredos curiosos pra um amigo, com pausa de suspense antes de cada número e um tom mais melancólico no número um."
+  },
+  "legenda": {
+    "dez minutos": "10 minutos",
+    "quatro bilhões e meio": "4,5 bilhões",
+    "três vírgula oito centímetros": "3,8 centímetros",
+    "seiscentos milhões": "600 milhões"
+  },
+  "impacto": "bateu",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "Os astronautas que pisaram na Lua sentiram um cheiro estranho.",
+        "E esse nem é o mais estranho."
+      ]
+    },
+    {
+      "id": "cheiro",
+      "numero": "5",
+      "nome": "O CHEIRO",
+      "cor": "#ff4fa3",
+      "falas": [
+        "Número cinco: a Lua tem cheiro.",
+        "A poeira grudava nas roupas e entrava na nave.",
+        "E todos sentiram o mesmo: cheiro de pólvora queimada."
+      ]
+    },
+    {
+      "id": "lado",
+      "numero": "4",
+      "nome": "O OUTRO LADO",
+      "cor": "#39d5ff",
+      "falas": [
+        "Número quatro: você nunca viu as costas da Lua.",
+        "Ela gira uma vez a cada volta que dá na Terra.",
+        "Por isso a gente só vê um lado."
+      ]
+    },
+    {
+      "id": "tremor",
+      "numero": "3",
+      "nome": "A LUA TREME",
+      "cor": "#ffb02e",
+      "falas": [
+        "Número três: tem terremoto na Lua.",
+        "Alguns tremores duram mais de dez minutos.",
+        "Na Terra, um tremor passa em segundos.",
+        "Lá a rocha é seca e vibra feito sino."
+      ]
+    },
+    {
+      "id": "origem",
+      "numero": "2",
+      "nome": "PEDAÇO DA TERRA",
+      "cor": "#ff6a3d",
+      "falas": [
+        "Número dois: a Lua pode ser um pedaço da Terra.",
+        "Os cientistas acreditam que um astro do tamanho de Marte bateu aqui há quatro bilhões e meio de anos.",
+        "Os destroços se juntaram e viraram a Lua."
+      ]
+    },
+    {
+      "id": "fuga",
+      "numero": "1",
+      "nome": "ELA ESTÁ INDO EMBORA",
+      "cor": "#d9dcff",
+      "falas": [
+        "E o número um é triste: a Lua está indo embora.",
+        "São três vírgula oito centímetros por ano, quase o que sua unha cresce.",
+        "Daqui a uns seiscentos milhões de anos, ela não vai mais cobrir o Sol inteiro.",
+        "E os eclipses totais vão começar a sumir."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Qual te pegou de surpresa?",
+        "Comenta o número."
+      ]
+    }
+  ]
+}
