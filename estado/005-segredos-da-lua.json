@@ -1,0 +1,22 @@
+{
+  "tag": "video-005-segredos-da-lua",
+  "duracao": 68.76,
+  "voz": "gemini",
+  "redes": {
+    "tiktok": {
+      "id": "6b1d0dd5eb81417f37fc18f3",
+      "modo": "agendado",
+      "quando": "2026-12-12T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b1d0dd6669944ad5fc3938f",
+      "modo": "agendado",
+      "quando": "2026-12-12T21:30:00Z"
+    },
+    "youtube": {
+      "id": "6b1d0dd6bc9ba00e32580127",
+      "modo": "agendado",
+      "quando": "2026-12-12T21:30:00Z"
+    }
+  }
+}
