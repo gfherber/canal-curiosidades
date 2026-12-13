@@ -1,0 +1,69 @@
+{
+  "titulo": "A água do seu copo é mais velha que o Sol",
+  "arquivo": "agua-mais-velha-que-o-sol",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido, tom de quem conta uma história de mistério pra um amigo, com pausa de suspense antes da revelação e um tom de espanto no final."
+  },
+  "legenda": {
+    "duzentos e sessenta graus abaixo de zero": "260 graus abaixo de zero",
+    "quatro bilhões e seiscentos milhões": "4,6 bilhões",
+    "entre trinta e cinquenta por cento": "entre 30 e 50%"
+  },
+  "impacto": "Sol",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "A água que você bebeu hoje pode ser mais velha que o Sol.",
+        "Olha essa história."
+      ]
+    },
+    {
+      "id": "nuvem",
+      "falas": [
+        "Antes do Sol existir, aqui tinha só uma nuvem enorme de gás e poeira.",
+        "Ela era gelada: uns duzentos e sessenta graus abaixo de zero.",
+        "Ali, a água se formava e congelava grudada em grãozinhos de poeira."
+      ]
+    },
+    {
+      "id": "nascimento",
+      "falas": [
+        "Há uns quatro bilhões e seiscentos milhões de anos, essa nuvem desabou e acendeu o Sol.",
+        "E ficou a dúvida: esse calor todo destruiu a água antiga?"
+      ]
+    },
+    {
+      "id": "pista",
+      "falas": [
+        "A pista está na água pesada.",
+        "É água com um hidrogênio mais gordinho, que tem um nêutron a mais.",
+        "Gelo formado no frio extremo junta muito mais dessa água pesada.",
+        "E os oceanos da Terra têm mais água pesada do que o disco do Sol jovem conseguiria fabricar sozinho."
+      ]
+    },
+    {
+      "id": "viagem",
+      "falas": [
+        "Por isso, os cientistas acreditam que parte daquele gelo antigo sobreviveu, escondido em rochas e cometas.",
+        "E acabou nos nossos oceanos."
+      ]
+    },
+    {
+      "id": "copo",
+      "falas": [
+        "Um estudo estimou que entre trinta e cinquenta por cento da água da Terra veio daquela nuvem.",
+        "Então, no seu copo, tem água mais velha que o próprio Sol."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Quantos copos de água você já bebeu hoje?",
+        "Comenta o número."
+      ]
+    }
+  ]
+}
