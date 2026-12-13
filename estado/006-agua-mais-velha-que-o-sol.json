@@ -1,0 +1,22 @@
+{
+  "tag": "video-006-agua-mais-velha-que-o-sol",
+  "duracao": 72.447,
+  "voz": "gemini",
+  "redes": {
+    "tiktok": {
+      "id": "6b1e5f8a74fb1334094107e6",
+      "modo": "agendado",
+      "quando": "2026-12-13T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b1e5f8acc218f1d97951c53",
+      "modo": "agendado",
+      "quando": "2026-12-13T21:30:00Z"
+    },
+    "youtube": {
+      "id": "6b1e5f8a4e5641fbccb07687",
+      "modo": "agendado",
+      "quando": "2026-12-13T21:30:00Z"
+    }
+  }
+}
