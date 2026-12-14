@@ -1,0 +1,22 @@
+{
+  "tag": "video-007-termometro-do-universo",
+  "duracao": 69.13,
+  "voz": "gemini",
+  "redes": {
+    "tiktok": {
+      "id": "6b1fb168bee0e9daae3424c7",
+      "modo": "agendado",
+      "quando": "2026-12-14T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b1fb1685f81751efe5dee48",
+      "modo": "agendado",
+      "quando": "2026-12-14T21:30:00Z"
+    },
+    "youtube": {
+      "id": "6b1fb168cc218f1d97fb770e",
+      "modo": "agendado",
+      "quando": "2026-12-14T21:30:00Z"
+    }
+  }
+}
