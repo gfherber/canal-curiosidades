@@ -1,0 +1,81 @@
+{
+  "titulo": "Do lugar mais frio ao mais quente do universo",
+  "arquivo": "termometro-do-universo",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e animado, tom de quem sobe um termômetro gigante com um amigo, com suspense antes de cada temperatura."
+  },
+  "legenda": {
+    "duzentos e setenta e dois graus negativos": "-272 °C",
+    "mil novecentos e oitenta e três": "1983",
+    "oitenta e nove graus negativos": "-89 °C",
+    "quatrocentos e sessenta e quatro graus": "464 °C",
+    "cinco mil e quinhentos graus": "5.500 °C",
+    "um milhão de graus": "1 milhão de °C",
+    "dois mil e doze": "2012",
+    "cinco trilhões de graus": "5 trilhões de °C",
+    "cem mil vezes": "100 mil vezes",
+    "de um a cinco": "de 1 a 5",
+    "cinco mil anos-luz": "5 mil anos-luz"
+  },
+  "impacto": "sopa",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "O lugar mais frio conhecido do universo fica a cinco mil anos-luz daqui.",
+        "E o mais quente foi feito por humanos.",
+        "Bora subir esse termômetro."
+      ]
+    },
+    {
+      "id": "bumerangue",
+      "falas": [
+        "Lá embaixo, a Nebulosa do Bumerangue.",
+        "Duzentos e setenta e dois graus negativos.",
+        "Mais gelada até que o fundo do espaço."
+      ]
+    },
+    {
+      "id": "terra",
+      "falas": [
+        "Subindo, o recorde da Terra.",
+        "Na Antártida, em mil novecentos e oitenta e três: oitenta e nove graus negativos.",
+        "Perto da nebulosa, isso é quase calor."
+      ]
+    },
+    {
+      "id": "venus",
+      "falas": [
+        "Agora Vênus, com quatrocentos e sessenta e quatro graus.",
+        "Mercúrio é mais perto do Sol, mas perde.",
+        "A atmosfera grossa prende o calor e o chão derreteria chumbo."
+      ]
+    },
+    {
+      "id": "sol",
+      "falas": [
+        "A superfície do Sol: uns cinco mil e quinhentos graus.",
+        "Só que a coroa, a camada de fora, passa de um milhão de graus.",
+        "Por quê? A ciência ainda investiga."
+      ]
+    },
+    {
+      "id": "lhc",
+      "falas": [
+        "E o topo fica aqui na Terra.",
+        "Em dois mil e doze, um acelerador perto de Genebra bateu núcleos de chumbo quase na velocidade da luz.",
+        "A sopa de partículas chegou a uns cinco trilhões de graus.",
+        "Mais de cem mil vezes o centro do Sol."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Se desse pra visitar só um, qual seria?",
+        "Comenta o número, de um a cinco."
+      ]
+    }
+  ]
+}
