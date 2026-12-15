@@ -1,0 +1,22 @@
+{
+  "tag": "video-008-e-se-o-sol-sumisse",
+  "duracao": 72.377,
+  "voz": "gemini",
+  "redes": {
+    "tiktok": {
+      "id": "6b21035986ed1d824758c195",
+      "modo": "agendado",
+      "quando": "2026-12-15T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b210359afd874d9d058caab",
+      "modo": "agendado",
+      "quando": "2026-12-15T21:30:00Z"
+    },
+    "youtube": {
+      "id": "6b21035958b62afa442d2d3d",
+      "modo": "agendado",
+      "quando": "2026-12-15T21:30:00Z"
+    }
+  }
+}
