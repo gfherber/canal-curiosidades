@@ -1,0 +1,87 @@
+{
+  "titulo": "E se o Sol sumisse agora",
+  "arquivo": "e-se-o-sol-sumisse",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e animado, tom de mistério e suspense, como quem conta um 'e se' assustador pra um amigo, com pausas curtas antes das viradas."
+  },
+  "legenda": {
+    "oito minutos": "8 minutos",
+    "oito minutos e vinte segundos": "8 minutos e 20 segundos",
+    "dois mil e dezessete": "2017",
+    "trinta quilômetros por segundo": "30 km por segundo",
+    "cinco bilhões": "5 bilhões",
+    "zero a dez": "0 a 10"
+  },
+  "impacto": "escuridão",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "E se o Sol sumisse agora, neste segundo?",
+        "Por oito minutos, você nem ia perceber.",
+        "E aí fica estranho."
+      ]
+    },
+    {
+      "id": "luz",
+      "falas": [
+        "A luz do Sol leva oito minutos e vinte segundos pra chegar.",
+        "O céu continuaria claro, com luz que já não tem dono."
+      ]
+    },
+    {
+      "id": "gravidade",
+      "falas": [
+        "E a Terra seguiria girando em volta do nada.",
+        "Porque a gravidade também viaja na velocidade da luz.",
+        "Em dois mil e dezessete, ondas gravitacionais e luz de uma colisão de estrelas chegaram quase juntas."
+      ]
+    },
+    {
+      "id": "escuro",
+      "falas": [
+        "Aí, de repente, escuridão.",
+        "A Lua apagaria junto: ela só brilha refletindo o Sol.",
+        "Só as estrelas continuariam lá."
+      ]
+    },
+    {
+      "id": "reta",
+      "falas": [
+        "Sem nada pra puxar, a Terra sairia em linha reta, a trinta quilômetros por segundo.",
+        "A Lua iria junto, presa na gente."
+      ]
+    },
+    {
+      "id": "frio",
+      "falas": [
+        "Sem luz, as plantas param de fazer fotossíntese.",
+        "E a superfície vai congelando aos poucos."
+      ]
+    },
+    {
+      "id": "vida",
+      "falas": [
+        "Mas no fundo do mar tem vida que nunca viu o Sol.",
+        "Micróbios das fontes hidrotermais, que tiram energia de reações químicas.",
+        "Esses talvez nem notassem a diferença."
+      ]
+    },
+    {
+      "id": "calma",
+      "falas": [
+        "Calma: o Sol não vai sumir.",
+        "Ele ainda tem uns cinco bilhões de anos de combustível."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "De zero a dez, quanto isso te deu medo?",
+        "Comenta o número."
+      ]
+    }
+  ]
+}
