@@ -1,0 +1,89 @@
+{
+  "titulo": "5 planetas que parecem impossíveis",
+  "arquivo": "planetas-impossiveis",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e animado, tom de quem revela algo absurdo pra um amigo, com pausa de suspense antes de cada número e voz mais baixa e misteriosa no número um."
+  },
+  "legenda": {
+    "um por cento": "1%",
+    "sete mil quilômetros por hora": "7 mil km/h",
+    "dois mil e quatrocentos graus": "2.400 graus",
+    "mil novecentos e noventa e dois": "1992",
+    "cento e sessenta": "160"
+  },
+  "impacto": "morta",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "Existe um planeta onde, à noite, chove ferro.",
+        "E esse nem é o mais estranho."
+      ]
+    },
+    {
+      "id": "doissois",
+      "numero": "5",
+      "nome": "DOIS SÓIS",
+      "cor": "#ffcf5c",
+      "falas": [
+        "Número cinco: um planeta com dois sóis.",
+        "Ele orbita duas estrelas.",
+        "Lá, o fim de tarde tem dois pores do sol."
+      ]
+    },
+    {
+      "id": "escuro",
+      "numero": "4",
+      "nome": "MAIS PRETO QUE CARVÃO",
+      "cor": "#ff5a4a",
+      "falas": [
+        "Número quatro: um planeta mais preto que carvão.",
+        "Reflete menos de um por cento da luz.",
+        "É tão quente que brilha num vermelho fraco, igual brasa."
+      ]
+    },
+    {
+      "id": "vidro",
+      "numero": "3",
+      "nome": "CHUVA DE VIDRO",
+      "cor": "#3fa9ff",
+      "falas": [
+        "Número três: um planeta azul igual à Terra.",
+        "Só que o azul não vem de oceano.",
+        "Os cientistas acreditam que lá chove vidro de lado, com ventos de mais de sete mil quilômetros por hora."
+      ]
+    },
+    {
+      "id": "ferro",
+      "numero": "2",
+      "nome": "CHUVA DE FERRO",
+      "cor": "#ff8a2a",
+      "falas": [
+        "Número dois: a chuva de ferro.",
+        "O lado de dia passa de dois mil e quatrocentos graus.",
+        "O ferro vira vapor, o vento leva pro lado escuro, e lá cai como chuva."
+      ]
+    },
+    {
+      "id": "pulsar",
+      "numero": "1",
+      "nome": "O PRIMEIRO",
+      "cor": "#b08cff",
+      "falas": [
+        "E o número um assusta.",
+        "Os primeiros planetas achados fora do sistema solar, em mil novecentos e noventa e dois, giram em volta de um cadáver de estrela.",
+        "Ela dá mais de cento e sessenta voltas por segundo.",
+        "O primeiro mundo alienígena que a gente achou orbita uma estrela morta."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Se pudesse visitar um, qual seria?",
+        "Comenta o número."
+      ]
+    }
+  ]
+}
