@@ -1,0 +1,22 @@
+{
+  "tag": "video-009-planetas-impossiveis",
+  "duracao": 67.04,
+  "voz": "gemini",
+  "redes": {
+    "tiktok": {
+      "id": "6b2253a83f3ab6712131f530",
+      "modo": "agendado",
+      "quando": "2026-12-16T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b2253a8383611fc69f22c22",
+      "modo": "agendado",
+      "quando": "2026-12-16T21:30:00Z"
+    },
+    "youtube": {
+      "id": "6b2253a9745a6a9f9f690b0f",
+      "modo": "agendado",
+      "quando": "2026-12-16T21:30:00Z"
+    }
+  }
+}
