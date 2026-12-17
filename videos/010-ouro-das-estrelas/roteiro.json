@@ -1,0 +1,70 @@
+{
+  "titulo": "O ouro de um anel nasceu numa batida de estrelas",
+  "arquivo": "ouro-das-estrelas",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido, tom de quem conta uma história épica pra um amigo, com pausa de suspense antes da batida das estrelas e um tom de espanto no final."
+  },
+  "legenda": {
+    "um bilhão de toneladas": "1 bilhão de toneladas",
+    "dois mil e dezessete": "2017",
+    "quatro metros": "4 metros",
+    "duzentos milhões": "200 milhões"
+  },
+  "impacto": "bater",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "O ouro de um anel pode ter nascido numa batida de estrelas mortas.",
+        "Olha essa história."
+      ]
+    },
+    {
+      "id": "estrela",
+      "falas": [
+        "Quando uma estrela gigante morre, pode sobrar uma estrela de nêutrons.",
+        "Do tamanho de uma cidade, mas com mais massa que o Sol.",
+        "Um cubinho de açúcar dela pesaria um bilhão de toneladas."
+      ]
+    },
+    {
+      "id": "batida",
+      "falas": [
+        "Às vezes, duas dessas giram uma em volta da outra até bater.",
+        "A explosão espalha matéria cheia de nêutrons, que vira ouro e platina."
+      ]
+    },
+    {
+      "id": "prova",
+      "falas": [
+        "Em dois mil e dezessete, os cientistas viram isso pela primeira vez.",
+        "Pela estimativa da NASA, essa batida fez centenas de Terras de ouro e platina."
+      ]
+    },
+    {
+      "id": "terra",
+      "falas": [
+        "Os cientistas acreditam que boa parte do ouro nasce assim.",
+        "Só que, na Terra jovem e derretida, o ferro afundou pro centro e levou quase todo o ouro.",
+        "No núcleo tem metal precioso pra cobrir o planeta com quatro metros."
+      ]
+    },
+    {
+      "id": "chuva",
+      "falas": [
+        "Então, de onde vem o ouro das minas?",
+        "Uma hipótese: mais de duzentos milhões de anos depois, uma chuva de meteoritos trouxe ouro novo.",
+        "Ou seja, o ouro de uma joia nasceu nas estrelas e caiu do céu."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Quantas coisas de ouro tem na sua casa?",
+        "Comenta o número."
+      ]
+    }
+  ]
+}
