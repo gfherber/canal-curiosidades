@@ -1,0 +1,22 @@
+{
+  "tag": "video-010-ouro-das-estrelas",
+  "duracao": 71.45,
+  "voz": "gemini",
+  "redes": {
+    "tiktok": {
+      "id": "6b23a4c2ab6e7f6c76b696bb",
+      "modo": "agendado",
+      "quando": "2026-12-17T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b23a4c439c237793f9de0db",
+      "modo": "agendado",
+      "quando": "2026-12-17T21:30:00Z"
+    },
+    "youtube": {
+      "id": "6b23a4c4ab6e7f6c76b69a10",
+      "modo": "agendado",
+      "quando": "2026-12-17T21:30:00Z"
+    }
+  }
+}
