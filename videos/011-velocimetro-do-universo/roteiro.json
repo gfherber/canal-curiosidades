@@ -1,0 +1,84 @@
+{
+  "titulo": "Sentado aí, você é mais rápido que a nave mais rápida",
+  "arquivo": "velocimetro-do-universo",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e animado, tom de quem vai acelerando junto com o velocímetro, com pausa de suspense antes de cada número e espanto no final."
+  },
+  "legenda": {
+    "mil e seiscentos quilômetros por hora": "1.600 km/h",
+    "vinte e oito mil quilômetros por hora": "28 mil km/h",
+    "dezesseis": "16",
+    "cento e sete mil quilômetros por hora": "107 mil km/h",
+    "dois mil e vinte e quatro": "2024",
+    "seiscentos e noventa e dois mil quilômetros por hora": "692 mil km/h",
+    "setecentos e vinte mil quilômetros por hora": "720 mil km/h",
+    "duzentos milhões": "200 milhões",
+    "trezentos mil quilômetros por segundo": "300 mil km/s",
+    "sete voltas e meia": "7 voltas e meia",
+    "um a seis": "1 a 6"
+  },
+  "impacto": "luz",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "Parado aí, você tá correndo pela galáxia mais rápido que a nave mais rápida já construída.",
+        "Bora ligar o velocímetro."
+      ]
+    },
+    {
+      "id": "giro",
+      "falas": [
+        "Primeiro, a Terra gira.",
+        "No equador, o chão anda a uns mil e seiscentos quilômetros por hora.",
+        "Mais rápido que um avião, e ninguém sente nada."
+      ]
+    },
+    {
+      "id": "estacao",
+      "falas": [
+        "A Estação Espacial vai a uns vinte e oito mil quilômetros por hora.",
+        "Ela vê dezesseis nasceres do sol por dia."
+      ]
+    },
+    {
+      "id": "orbita",
+      "falas": [
+        "Agora, a Terra em volta do Sol.",
+        "São uns cento e sete mil quilômetros por hora."
+      ]
+    },
+    {
+      "id": "sonda",
+      "falas": [
+        "O recorde humano é de uma sonda que mergulha perto do Sol.",
+        "Em dois mil e vinte e quatro, ela chegou a seiscentos e noventa e dois mil quilômetros por hora."
+      ]
+    },
+    {
+      "id": "galaxia",
+      "falas": [
+        "Só que o Sol leva a gente junto, dando a volta na galáxia.",
+        "A uns setecentos e vinte mil quilômetros por hora. Mais rápido que a sonda.",
+        "Uma volta inteira demora mais de duzentos milhões de anos."
+      ]
+    },
+    {
+      "id": "luz",
+      "falas": [
+        "E o topo do velocímetro é a luz.",
+        "Trezentos mil quilômetros por segundo.",
+        "Em um segundo, ela dá sete voltas e meia na Terra."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Qual dessas velocidades mais te assustou?",
+        "Comenta de um a seis."
+      ]
+    }
+  ]
+}
