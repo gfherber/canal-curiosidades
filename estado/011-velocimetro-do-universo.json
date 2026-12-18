@@ -1,0 +1,22 @@
+{
+  "tag": "video-011-velocimetro-do-universo",
+  "duracao": 65.246,
+  "voz": "gemini",
+  "redes": {
+    "tiktok": {
+      "id": "6b24f7764242b7afb63e10c4",
+      "modo": "agendado",
+      "quando": "2026-12-18T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b24f77653ff05cb2914c793",
+      "modo": "agendado",
+      "quando": "2026-12-18T21:30:00Z"
+    },
+    "youtube": {
+      "id": "6b24f7764242b7afb63e10c7",
+      "modo": "agendado",
+      "quando": "2026-12-18T21:30:00Z"
+    }
+  }
+}
