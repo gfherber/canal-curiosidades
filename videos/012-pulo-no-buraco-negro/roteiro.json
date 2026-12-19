@@ -1,0 +1,73 @@
+{
+  "titulo": "E se você pulasse num buraco negro?",
+  "arquivo": "pulo-no-buraco-negro",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e animado, tom de suspense e mistério, como quem conta um 'e se' arrepiante pra um amigo, com pausa curta antes de cada virada e espanto nos números."
+  },
+  "legenda": {
+    "quatro milhões": "4 milhões",
+    "vinte e cinco milhões de quilômetros": "25 milhões de km",
+    "três horas": "3 horas",
+    "doze vírgula oito segundos": "12,8 segundos",
+    "um ou dois": "1 ou 2"
+  },
+  "impacto": "congelado",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "E se você pulasse dentro de um buraco negro?",
+        "O jeito que você acaba depende de uma coisa só: o tamanho dele."
+      ]
+    },
+    {
+      "id": "borda",
+      "falas": [
+        "Todo buraco negro tem uma borda invisível, o horizonte de eventos.",
+        "Passou dali, nada volta.",
+        "Nem a luz."
+      ]
+    },
+    {
+      "id": "pequeno",
+      "falas": [
+        "Num buraco negro pequeno, com a massa de algumas estrelas, a gravidade puxa seus pés muito mais forte que a cabeça.",
+        "Você seria esticado feito macarrão antes mesmo de chegar na borda.",
+        "Os cientistas chamam isso de espaguetificação."
+      ]
+    },
+    {
+      "id": "gigante",
+      "falas": [
+        "Agora troca pelo gigante do centro da nossa galáxia.",
+        "Ele tem uns quatro milhões de vezes a massa do Sol.",
+        "A borda tem uns vinte e cinco milhões de quilômetros de largura."
+      ]
+    },
+    {
+      "id": "dentro",
+      "falas": [
+        "Numa simulação da NASA, a queda até a borda leva umas três horas.",
+        "E você atravessa ainda inteiro.",
+        "Só que lá dentro sobram doze vírgula oito segundos até o esticão chegar também."
+      ]
+    },
+    {
+      "id": "fora",
+      "falas": [
+        "E quem ficou do lado de fora vê outra coisa.",
+        "Você vai ficando cada vez mais lento, até parecer congelado na borda.",
+        "Pra eles, você nunca termina de cair."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Se fosse obrigado, você pulava no pequeno ou no gigante?",
+        "Comenta um ou dois."
+      ]
+    }
+  ]
+}
