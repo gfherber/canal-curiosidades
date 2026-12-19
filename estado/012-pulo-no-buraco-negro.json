@@ -1,0 +1,22 @@
+{
+  "tag": "video-012-pulo-no-buraco-negro",
+  "duracao": 72.572,
+  "voz": "gemini",
+  "redes": {
+    "tiktok": {
+      "id": "6b264896d0c4ec9f2a4bc848",
+      "modo": "agendado",
+      "quando": "2026-12-19T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b264896b69b913abbb48c41",
+      "modo": "agendado",
+      "quando": "2026-12-19T21:30:00Z"
+    },
+    "youtube": {
+      "id": "6b264897a35e6e409db1bcd9",
+      "modo": "agendado",
+      "quando": "2026-12-19T21:30:00Z"
+    }
+  }
+}
