@@ -1,0 +1,22 @@
+{
+  "tag": "video-013-segredos-de-marte",
+  "duracao": 70.17,
+  "voz": "gemini",
+  "redes": {
+    "tiktok": {
+      "id": "6b279aed8853afb10b1e122f",
+      "modo": "agendado",
+      "quando": "2026-12-20T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b279aeeba690c34a1330678",
+      "modo": "agendado",
+      "quando": "2026-12-20T21:30:00Z"
+    },
+    "youtube": {
+      "id": "6b279aeec7a6e541bd23037d",
+      "modo": "agendado",
+      "quando": "2026-12-20T21:30:00Z"
+    }
+  }
+}
