@@ -1,0 +1,90 @@
+{
+  "titulo": "5 coisas de Marte que parecem mentira",
+  "arquivo": "segredos-de-marte",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e animado, tom de quem conta um segredo absurdo pra um amigo, com pausa de suspense antes de cada número e voz mais baixa e dramática no número um."
+  },
+  "legenda": {
+    "quatro mil quilômetros": "4 mil km",
+    "até sete de profundidade": "até 7 de profundidade",
+    "vinte e dois quilômetros": "22 km",
+    "dois metros": "2 metros",
+    "trinta a cinquenta milhões de anos": "30 a 50 milhões de anos"
+  },
+  "impacto": "despedaçar",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "Em Marte, a neve pode cair em formato de cubinho.",
+        "E isso nem é o mais estranho."
+      ]
+    },
+    {
+      "id": "azul",
+      "numero": "5",
+      "nome": "PÔR DO SOL AZUL",
+      "cor": "#4dd8ff",
+      "falas": [
+        "Número cinco: o pôr do sol de Marte é azul.",
+        "Aqui ele fica vermelho. Lá, a poeira fina deixa passar melhor a luz azul.",
+        "Então o céu em volta do Sol fica azulado."
+      ]
+    },
+    {
+      "id": "neve",
+      "numero": "4",
+      "nome": "NEVE DE GELO SECO",
+      "cor": "#a8ffcf",
+      "falas": [
+        "Número quatro: neve de gelo seco.",
+        "Nos polos, à noite, cai neve de gás carbônico congelado.",
+        "Os flocos devem ter forma de cubo, mais finos que um fio de cabelo."
+      ]
+    },
+    {
+      "id": "canion",
+      "numero": "3",
+      "nome": "O CÂNION GIGANTE",
+      "cor": "#ff6f61",
+      "falas": [
+        "Número três: o maior cânion do sistema solar.",
+        "Uns quatro mil quilômetros de comprimento e até sete de profundidade.",
+        "Quase dez vezes mais comprido que o Grand Canyon."
+      ]
+    },
+    {
+      "id": "vulcao",
+      "numero": "2",
+      "nome": "O VULCÃO MONSTRO",
+      "cor": "#ffc145",
+      "falas": [
+        "Número dois: o maior vulcão do sistema solar.",
+        "O Monte Olimpo tem uns vinte e dois quilômetros de altura.",
+        "Duas vezes e meia o Everest."
+      ]
+    },
+    {
+      "id": "fobos",
+      "numero": "1",
+      "nome": "A LUA CONDENADA",
+      "cor": "#ff4fb0",
+      "falas": [
+        "E o número um dá até dó.",
+        "Marte está puxando a própria lua, Fobos, pra perto.",
+        "Ela chega dois metros mais perto por século.",
+        "Em trinta a cinquenta milhões de anos, Marte vai despedaçar essa lua.",
+        "E alguns cientistas acham que os pedaços podem virar um anel."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Qual desses mais te surpreendeu?",
+        "Comenta o número."
+      ]
+    }
+  ]
+}
