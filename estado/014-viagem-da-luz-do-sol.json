@@ -1,0 +1,22 @@
+{
+  "tag": "video-014-viagem-da-luz-do-sol",
+  "duracao": 60.57,
+  "voz": "gemini",
+  "redes": {
+    "tiktok": {
+      "id": "6b28eb90a4df03cada6b22e3",
+      "modo": "agendado",
+      "quando": "2026-12-21T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b28eb9030e66d73ec81b699",
+      "modo": "agendado",
+      "quando": "2026-12-21T21:30:00Z"
+    },
+    "youtube": {
+      "id": "6b28eb903f4646b74e2614f0",
+      "modo": "agendado",
+      "quando": "2026-12-21T21:30:00Z"
+    }
+  }
+}
