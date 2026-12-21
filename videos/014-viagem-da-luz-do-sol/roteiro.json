@@ -1,0 +1,70 @@
+{
+  "titulo": "A luz do Sol no seu rosto saiu de lá no tempo dos mamutes",
+  "arquivo": "viagem-da-luz-do-sol",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido, tom de quem conta uma aventura pra um amigo, com espanto na parte dos milhares de anos e uma virada divertida na parte dos oito minutos."
+  },
+  "legenda": {
+    "quinze milhões": "15 milhões",
+    "cinco mil e quinhentos": "5.500",
+    "oito minutos": "8 minutos",
+    "cem bilhões": "100 bilhões"
+  },
+  "impacto": "enfim",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "A luz do Sol no seu rosto pode ter começado a viagem quando ainda tinha mamute na Terra.",
+        "Olha essa viagem."
+      ]
+    },
+    {
+      "id": "nucleo",
+      "falas": [
+        "Tudo começa no centro do Sol, a uns quinze milhões de graus.",
+        "Lá, o hidrogênio se funde em hélio e solta energia em forma de luz."
+      ]
+    },
+    {
+      "id": "labirinto",
+      "falas": [
+        "Só que o Sol é tão denso por dentro que a luz não anda em linha reta.",
+        "Ela é engolida e cuspida trilhões de vezes, cada vez pra um lado.",
+        "Essa saída leva, pelas estimativas, dezenas de milhares de anos."
+      ]
+    },
+    {
+      "id": "bolhas",
+      "falas": [
+        "Perto da superfície, a energia sobe em bolhas de gás quente do tamanho de um país.",
+        "Elas sobem, esfriam e afundam, como sopa fervendo."
+      ]
+    },
+    {
+      "id": "fuga",
+      "falas": [
+        "Na superfície, a uns cinco mil e quinhentos graus, a luz enfim se solta.",
+        "Daí até a Terra, só uns oito minutos.",
+        "Milhares de anos pra sair de casa, oito minutos pro resto."
+      ]
+    },
+    {
+      "id": "atalho",
+      "falas": [
+        "Já o neutrino, uma partícula fantasma das mesmas fusões, atravessa o Sol quase sem bater em nada.",
+        "Pela unha do seu dedão passam uns cem bilhões deles por segundo.",
+        "E você nem sente."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Quantas horas de sol você pegou hoje?",
+        "Comenta o número."
+      ]
+    }
+  ]
+}
