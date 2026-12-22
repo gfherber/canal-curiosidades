@@ -1,0 +1,94 @@
+{
+  "titulo": "Tem planeta onde o dia dura mais que o ano",
+  "arquivo": "relogio-dos-planetas",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e divertido, tom de quem compara relógios com um amigo, com espanto crescente a cada planeta e uma risada contida na parte dos aniversários."
+  },
+  "legenda": {
+    "dez horas": "10 horas",
+    "dezessete horas": "17 horas",
+    "quarenta e dois anos": "42 anos",
+    "vinte e quatro horas e trinta e nove minutos": "24h39min",
+    "quarenta minutos": "40 minutos",
+    "cento e setenta e seis": "176",
+    "dois anos": "2 anos",
+    "dois aniversários": "2 aniversários",
+    "duzentos e quarenta e três": "243",
+    "duzentos e vinte e cinco": "225"
+  },
+  "impacto": "oeste",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "Tem planeta onde o dia dura mais que o ano inteiro.",
+        "Bora comparar o dia de cada planeta."
+      ]
+    },
+    {
+      "id": "jupiter",
+      "numero": "1",
+      "nome": "JÚPITER",
+      "cor": "#ff9e6d",
+      "falas": [
+        "Júpiter é o mais apressado.",
+        "Esse gigante dá uma volta em si mesmo em menos de dez horas.",
+        "É o dia mais curto do Sistema Solar."
+      ]
+    },
+    {
+      "id": "urano",
+      "numero": "2",
+      "nome": "URANO",
+      "cor": "#5ce1e6",
+      "falas": [
+        "Em Urano, o dia dura umas dezessete horas.",
+        "Só que o planeta gira deitado de lado.",
+        "Aí cada polo passa quarenta e dois anos seguidos de dia, e depois quarenta e dois anos de noite."
+      ]
+    },
+    {
+      "id": "marte",
+      "numero": "3",
+      "nome": "MARTE",
+      "cor": "#ff5d5d",
+      "falas": [
+        "Marte é quase um gêmeo nosso.",
+        "O dia lá tem vinte e quatro horas e trinta e nove minutos.",
+        "Uns quarenta minutos a mais pra dormir, todo dia."
+      ]
+    },
+    {
+      "id": "mercurio",
+      "numero": "4",
+      "nome": "MERCÚRIO",
+      "cor": "#c9b8ff",
+      "falas": [
+        "Em Mercúrio, de um nascer do sol até o outro, passam cento e setenta e seis dias da Terra.",
+        "Isso dá dois anos de Mercúrio.",
+        "Seriam dois aniversários antes do dia acabar."
+      ]
+    },
+    {
+      "id": "venus",
+      "numero": "5",
+      "nome": "VÊNUS",
+      "cor": "#ffd166",
+      "falas": [
+        "E Vênus é o mais esquisito.",
+        "Ele leva duzentos e quarenta e três dias pra girar uma vez.",
+        "Mais que os duzentos e vinte e cinco dias do ano dele.",
+        "E gira ao contrário: lá, o sol nasce no oeste."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Quantas horas teria o seu dia perfeito?",
+        "Comenta o número."
+      ]
+    }
+  ]
+}
