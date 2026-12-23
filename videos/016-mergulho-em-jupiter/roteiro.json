@@ -1,0 +1,74 @@
+{
+  "titulo": "E se você mergulhasse em Júpiter?",
+  "arquivo": "mergulho-em-jupiter",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e animado, tom de aventura e suspense, como quem narra uma descida perigosa pra um amigo, com pausa curta antes de cada virada e espanto nos números."
+  },
+  "legenda": {
+    "quinhentos quilômetros por hora": "500 km/h",
+    "mil novecentos e noventa e cinco": "1995",
+    "cento e setenta mil quilômetros por hora": "170 mil km/h",
+    "cinquenta e oito minutos": "58 minutos",
+    "vinte e três vezes": "23 vezes",
+    "onze mil quilômetros": "11 mil km",
+    "um, dois ou três": "1, 2 ou 3"
+  },
+  "impacto": "vaporizou",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "E se você mergulhasse de cabeça em Júpiter?",
+        "Spoiler: lá não tem chão pra te segurar."
+      ]
+    },
+    {
+      "id": "nuvens",
+      "falas": [
+        "Primeiro vêm as nuvens de amônia e água, num céu de hidrogênio e hélio.",
+        "E o vento no equador passa de quinhentos quilômetros por hora."
+      ]
+    },
+    {
+      "id": "sonda",
+      "falas": [
+        "A NASA já fez esse mergulho, em mil novecentos e noventa e cinco.",
+        "A sonda Galileo entrou a cento e setenta mil quilômetros por hora.",
+        "Mandou dados por cinquenta e oito minutos e aguentou quase vinte e três vezes a pressão do ar da Terra.",
+        "Depois, o calor vaporizou a sonda inteira."
+      ]
+    },
+    {
+      "id": "metal",
+      "falas": [
+        "Digamos que você continue.",
+        "A pressão fica tão absurda que arranca os elétrons do hidrogênio.",
+        "Ele vira um líquido que conduz eletricidade feito metal.",
+        "Daí sai um campo magnético dezenas de vezes mais forte que o da Terra."
+      ]
+    },
+    {
+      "id": "chuva",
+      "falas": [
+        "Lá pelos onze mil quilômetros de fundura, experimentos com laser sugerem que pode chover hélio."
+      ]
+    },
+    {
+      "id": "centro",
+      "falas": [
+        "E no centro?",
+        "A sonda Juno indica que o núcleo nem deve ser sólido.",
+        "Ou seja, você cairia no maior planeta do Sistema Solar sem nunca achar chão."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Até onde você aguentaria descer?",
+        "Nuvens, metal ou centro? Comenta um, dois ou três."
+      ]
+    }
+  ]
+}
