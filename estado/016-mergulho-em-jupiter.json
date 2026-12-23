@@ -1,0 +1,22 @@
+{
+  "tag": "video-016-mergulho-em-jupiter",
+  "duracao": 70.864,
+  "voz": "gemini",
+  "redes": {
+    "tiktok": {
+      "id": "6b2b8fb3f246ed45ed09399e",
+      "modo": "agendado",
+      "quando": "2026-12-23T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b2b8fb317fd51e0afc90f1c",
+      "modo": "agendado",
+      "quando": "2026-12-23T21:30:00Z"
+    },
+    "youtube": {
+      "id": "6b2b8fb4b205fc5c2e302b00",
+      "modo": "agendado",
+      "quando": "2026-12-23T21:30:00Z"
+    }
+  }
+}
