@@ -1,0 +1,22 @@
+{
+  "tag": "video-017-luas-estranhas",
+  "duracao": 71.58,
+  "voz": "gemini",
+  "redes": {
+    "tiktok": {
+      "id": "6b2ce00519ced2050aa3f2c8",
+      "modo": "agendado",
+      "quando": "2026-12-24T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b2ce007cf4001168b67b217",
+      "modo": "agendado",
+      "quando": "2026-12-24T21:30:00Z"
+    },
+    "youtube": {
+      "id": "6b2ce008cf4001168b67b501",
+      "modo": "agendado",
+      "quando": "2026-12-24T21:30:00Z"
+    }
+  }
+}
