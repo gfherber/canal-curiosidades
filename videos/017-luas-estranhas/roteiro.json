@@ -1,0 +1,88 @@
+{
+  "titulo": "5 luas mais estranhas que muito planeta",
+  "arquivo": "luas-estranhas",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e animado, tom de quem conta um segredo absurdo pra um amigo, com pausa de suspense antes de cada número e voz mais baixa e dramática no número um."
+  },
+  "legenda": {
+    "doze minutos": "12 minutos",
+    "cem metros": "100 metros",
+    "vinte quilômetros": "20 km"
+  },
+  "impacto": "oceano",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "Tem uma lua com um penhasco tão alto que a queda levaria doze minutos.",
+        "E essa nem é a mais estranha."
+      ]
+    },
+    {
+      "id": "encelado",
+      "numero": "5",
+      "nome": "A LUA DOS JATOS",
+      "cor": "#7ee8fa",
+      "falas": [
+        "Número cinco: Encélado, lua de Saturno.",
+        "É o que mais reflete luz no sistema solar.",
+        "E seus jatos de gelo formam um anel de Saturno."
+      ]
+    },
+    {
+      "id": "io",
+      "numero": "4",
+      "nome": "A LUA DOS VULCÕES",
+      "cor": "#ffb347",
+      "falas": [
+        "Número quatro: Io, lua de Júpiter.",
+        "Tem centenas de vulcões, com lava jorrando a dezenas de quilômetros.",
+        "Júpiter aperta tanto essa lua que o chão sobe e desce até cem metros."
+      ]
+    },
+    {
+      "id": "miranda",
+      "numero": "3",
+      "nome": "O PENHASCO",
+      "cor": "#c39bff",
+      "falas": [
+        "Número três: Miranda, lua de Urano.",
+        "Tem o penhasco mais alto conhecido, uns vinte quilômetros.",
+        "Com a gravidade fraquinha, a queda levaria uns doze minutos."
+      ]
+    },
+    {
+      "id": "tita",
+      "numero": "2",
+      "nome": "LAGOS DE METANO",
+      "cor": "#ffe066",
+      "falas": [
+        "Número dois: Titã, a maior lua de Saturno.",
+        "Tem lagos e mares, só que de metano líquido.",
+        "O ar é denso e a gravidade é fraca.",
+        "Cientistas dizem que talvez desse pra voar com asas nos braços."
+      ]
+    },
+    {
+      "id": "europa",
+      "numero": "1",
+      "nome": "O OCEANO ESCONDIDO",
+      "cor": "#5cffb0",
+      "falas": [
+        "E o número um pode mudar tudo.",
+        "Europa, lua de Júpiter, esconde um oceano debaixo do gelo.",
+        "Deve ter o dobro da água de todos os oceanos da Terra.",
+        "E a NASA mandou uma sonda pra ver se lá pode haver vida."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Qual dessas luas você queria visitar?",
+        "Comenta o número."
+      ]
+    }
+  ]
+}
