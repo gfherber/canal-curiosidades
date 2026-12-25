@@ -1,0 +1,79 @@
+{
+  "titulo": "O presente de Natal mais arriscado da história foi pro espaço",
+  "arquivo": "telescopio-de-natal",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido, tom de quem conta uma aventura de Natal pra um amigo, com tensão na parte das falhas e alívio animado quando dá tudo certo."
+  },
+  "legenda": {
+    "dois mil e vinte e um": "2021",
+    "seis metros e meio": "6,5 metros",
+    "dezoito": "18",
+    "quarenta e oito gramas": "48 gramas",
+    "oitenta e cinco graus": "85 graus",
+    "menos duzentos e trinta e três": "-233",
+    "trezentas e quarenta e quatro": "344",
+    "duas semanas": "2 semanas",
+    "um milhão e meio": "1,5 milhão",
+    "quatro vezes": "4 vezes",
+    "dez anos": "10 anos",
+    "duzentos e oitenta milhões": "280 milhões",
+    "catorze bilhões": "14 bilhões"
+  },
+  "impacto": "certo",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "No Natal de dois mil e vinte e um, foi pro espaço o presente mais arriscado da história.",
+        "Um telescópio gigante, dobrado, que precisava se abrir sozinho."
+      ]
+    },
+    {
+      "id": "espelho",
+      "falas": [
+        "O espelho tem seis metros e meio, grande demais pro foguete.",
+        "Por isso são dezoito hexágonos que dobram feito origami.",
+        "Todos têm ouro, que no total pesa só uns quarenta e oito gramas."
+      ]
+    },
+    {
+      "id": "guardasol",
+      "falas": [
+        "Pra ver o calor das estrelas, ele precisa ficar gelado.",
+        "Por isso abriu um guarda-sol do tamanho de uma quadra de tênis.",
+        "Do lado do Sol, uns oitenta e cinco graus. Do outro, menos duzentos e trinta e três."
+      ]
+    },
+    {
+      "id": "tensao",
+      "falas": [
+        "Eram trezentas e quarenta e quatro peças que, se uma falhasse, punham tudo a perder.",
+        "Duas semanas depois, a última asa do espelho travou.",
+        "E deu tudo certo."
+      ]
+    },
+    {
+      "id": "destino",
+      "falas": [
+        "Ele mora a um milhão e meio de quilômetros, quatro vezes a distância da Lua.",
+        "O lançamento foi tão certeiro que sobrou combustível pra mais de dez anos."
+      ]
+    },
+    {
+      "id": "presente",
+      "falas": [
+        "O presente de verdade: luz de galáxias de quando o universo tinha uns duzentos e oitenta milhões de anos.",
+        "Hoje ele tem quase catorze bilhões."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Quantos presentes você ganhou nesse Natal?",
+        "Comenta o número."
+      ]
+    }
+  ]
+}
