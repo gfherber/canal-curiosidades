@@ -1,0 +1,22 @@
+{
+  "tag": "video-018-telescopio-de-natal",
+  "duracao": 67.07,
+  "voz": "gemini",
+  "redes": {
+    "tiktok": {
+      "id": "6b2e318b1190b2fe8484f86c",
+      "modo": "agendado",
+      "quando": "2026-12-25T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b2e318b1444d0e1aa396c3a",
+      "modo": "agendado",
+      "quando": "2026-12-25T21:30:00Z"
+    },
+    "youtube": {
+      "id": "6b2e318b9150bd720a2d38b9",
+      "modo": "agendado",
+      "quando": "2026-12-25T21:30:00Z"
+    }
+  }
+}
