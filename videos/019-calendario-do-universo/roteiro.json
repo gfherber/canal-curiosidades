@@ -1,0 +1,93 @@
+{
+  "titulo": "A história do universo em um ano: a gente chega no último minuto",
+  "arquivo": "calendario-do-universo",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e animado, tom de quem vai virando as folhas de um calendário com um amigo, com espanto crescente no fim do ano e uma pausa dramática antes da meia-noite."
+  },
+  "legenda": {
+    "treze vírgula oito bilhões": "13,8 bilhões",
+    "doze meses": "12 meses",
+    "primeiro de janeiro": "1º de janeiro",
+    "três de janeiro": "3 de janeiro",
+    "primeiro de setembro": "1º de setembro",
+    "trinta de dezembro": "30 de dezembro",
+    "trinta e um": "31",
+    "onze e quarenta e oito da noite": "23h48",
+    "onze minutos": "11 minutos",
+    "oitenta anos": "80 anos",
+    "dois décimos de segundo": "0,2 segundo"
+  },
+  "impacto": "meia-noite",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "Se a história do universo coubesse em um ano, a gente só ia chegar nos últimos minutos.",
+        "São treze vírgula oito bilhões de anos espremidos em doze meses.",
+        "O Big Bang é a meia-noite do dia primeiro de janeiro."
+      ]
+    },
+    {
+      "id": "estrelas",
+      "numero": "1",
+      "nome": "ESTRELAS",
+      "cor": "#8ec5ff",
+      "falas": [
+        "As primeiras estrelas podem ter acendido já no dia três de janeiro.",
+        "Daí pra frente, o céu vai se enchendo de galáxias."
+      ]
+    },
+    {
+      "id": "sol",
+      "numero": "2",
+      "nome": "O SOL",
+      "cor": "#ffcf5c",
+      "falas": [
+        "Só que o nosso Sol nasce só no dia primeiro de setembro.",
+        "Dois terços do ano já tinham passado sem ele."
+      ]
+    },
+    {
+      "id": "vida",
+      "numero": "3",
+      "nome": "VIDA",
+      "cor": "#7cf5c4",
+      "falas": [
+        "No fim de setembro, aparecem os sinais de vida mais antigos da Terra.",
+        "Micróbios tão pequenos que nem dá pra ver a olho nu."
+      ]
+    },
+    {
+      "id": "dinossauros",
+      "numero": "4",
+      "nome": "DINOSSAUROS",
+      "cor": "#ff8a6b",
+      "falas": [
+        "Os dinossauros chegam no dia de Natal.",
+        "E somem no dia trinta de dezembro, de manhã.",
+        "Nem uma semana nesse calendário."
+      ]
+    },
+    {
+      "id": "humanos",
+      "numero": "5",
+      "nome": "A GENTE",
+      "cor": "#ff6ad5",
+      "falas": [
+        "E a gente?",
+        "A nossa espécie aparece no dia trinta e um, às onze e quarenta e oito da noite.",
+        "Faltando uns onze minutos pra meia-noite.",
+        "E uma vida inteira de oitenta anos dura menos de dois décimos de segundo."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Chuta aí: quantos segundos o Brasil tem nesse calendário?",
+        "Comenta o número."
+      ]
+    }
+  ]
+}
