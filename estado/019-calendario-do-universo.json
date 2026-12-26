@@ -1,0 +1,22 @@
+{
+  "tag": "video-019-calendario-do-universo",
+  "duracao": 59.788,
+  "voz": "gemini",
+  "redes": {
+    "tiktok": {
+      "id": "6b2f83a06a8dfd2bf7251e4d",
+      "modo": "agendado",
+      "quando": "2026-12-26T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b2f83a03b7750b7eaeab94f",
+      "modo": "agendado",
+      "quando": "2026-12-26T21:30:00Z"
+    },
+    "youtube": {
+      "id": "6b2f83a1b240e18b87dd3dca",
+      "modo": "agendado",
+      "quando": "2026-12-26T21:30:00Z"
+    }
+  }
+}
