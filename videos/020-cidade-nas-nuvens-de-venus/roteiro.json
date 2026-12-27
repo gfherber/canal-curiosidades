@@ -1,0 +1,78 @@
+{
+  "titulo": "E se você fosse morar em Vênus?",
+  "arquivo": "cidade-nas-nuvens-de-venus",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e animado, tom de quem apresenta um plano de mudança maluco pra um amigo: começa assustador, vira esperançoso quando sobe pras nuvens, com pausa curta antes de cada virada e espanto nos números."
+  },
+  "legenda": {
+    "quatrocentos e sessenta graus": "460 °C",
+    "noventa vezes": "90 vezes",
+    "novecentos metros": "900 metros",
+    "mil novecentos e oitenta e dois": "1982",
+    "Venera treze": "Venera 13",
+    "trinta minutos": "30 minutos",
+    "cento e vinte e sete": "127",
+    "cinquenta quilômetros": "50 km",
+    "noventa por cento": "90%",
+    "quatro dias": "4 dias",
+    "duzentos e quarenta e três": "243",
+    "zero a dez": "0 a 10"
+  },
+  "impacto": "se calou",
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "E se você fosse morar em Vênus?",
+        "No chão, é o planeta mais quente do Sistema Solar."
+      ]
+    },
+    {
+      "id": "chao",
+      "falas": [
+        "A superfície passa de quatrocentos e sessenta graus, calor pra derreter chumbo.",
+        "E o ar aperta umas noventa vezes mais que aqui, igual a estar a mais de novecentos metros debaixo do mar."
+      ]
+    },
+    {
+      "id": "venera",
+      "falas": [
+        "Em mil novecentos e oitenta e dois, a sonda Venera treze pousou lá.",
+        "Era pra durar uns trinta minutos.",
+        "Aguentou cento e vinte e sete, e se calou."
+      ]
+    },
+    {
+      "id": "nuvens",
+      "falas": [
+        "Só que, pouco acima de cinquenta quilômetros de altura, tudo muda.",
+        "A pressão fica igual à da Terra, e a temperatura cai pra faixa da água líquida.",
+        "E a gravidade é noventa por cento da nossa."
+      ]
+    },
+    {
+      "id": "balao",
+      "falas": [
+        "Agora o truque: o ar de lá é quase todo gás carbônico, mais pesado que o nosso.",
+        "Então um balão cheio de ar respirável boiaria lá em cima.",
+        "Sua casa seria o próprio balão."
+      ]
+    },
+    {
+      "id": "problema",
+      "falas": [
+        "O problema? As nuvens são de ácido sulfúrico.",
+        "E elas dão a volta no planeta em uns quatro dias, enquanto Vênus leva duzentos e quarenta e três pra girar."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "De zero a dez, você toparia morar nas nuvens?",
+        "Comenta sua nota."
+      ]
+    }
+  ]
+}
