@@ -1,0 +1,22 @@
+{
+  "tag": "video-020-cidade-nas-nuvens-de-venus",
+  "duracao": 63.932,
+  "voz": "gemini",
+  "redes": {
+    "tiktok": {
+      "id": "6b30d4e2ac880bf91b6720b7",
+      "modo": "agendado",
+      "quando": "2026-12-27T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b30d4e3bdeb1936449ee0e0",
+      "modo": "agendado",
+      "quando": "2026-12-27T21:30:00Z"
+    },
+    "youtube": {
+      "id": "6b30d4e3e1a66c0620acf0fe",
+      "modo": "agendado",
+      "quando": "2026-12-27T21:30:00Z"
+    }
+  }
+}
