@@ -4,5 +4,5 @@
   "horarios": ["18:30"],
   "fuso": "America/Sao_Paulo",
   "videos_por_execucao": 3,
-  "ebook": {"ativo": false, "link": "", "chamada": "📖 O ebook do canal está no link da bio."}
+  "ebook": {"ativo": true, "nome": "Dossiê do Universo", "link": "", "chamada_sem_link": "📖 Conhece o Dossiê do Universo, o ebook da Órbita: 32 arquivos do espaço que parecem mentira. Tá no perfil.", "chamada_com_link": "📖 Dossiê do Universo, o ebook da Órbita: 32 arquivos do espaço que parecem mentira. Link no perfil."}
 }

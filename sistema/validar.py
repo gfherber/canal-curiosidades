@@ -14,6 +14,8 @@ def validar(p):
     if not o.get('tema'): e.append('post.json sem tema')
     fim = ' '.join(r['cenas'][-1]['falas']).lower()
     if not any(k in fim for k in ('segue', 'perfil')): e.append('a ultima cena precisa convidar pra seguir ou pro perfil')
+    eb = json.loads((pathlib.Path(__file__).resolve().parent.parent / 'config.json').read_text('utf-8')).get('ebook', {})
+    if eb.get('ativo') and eb['nome'].lower() not in fim: e.append(f'a ultima cena precisa citar o ebook: {eb["nome"]}')
     if 'comenta o número' in fim: e.append('troque o "comenta o número" por um convite pra mandar pra alguem')
     curto = r.get('curto')
     if not curto: e.append('falta "curto" no roteiro.json (cenas da versao do Instagram)')
