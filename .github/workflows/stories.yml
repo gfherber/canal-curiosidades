@@ -1,0 +1,27 @@
+name: Stories
+on:
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: 'investigar (so leitura) ou agora (publica)'
+        default: investigar
+        required: true
+      arquivos:
+        description: 'Artes da pasta stories/, na ordem, separadas por espaco'
+        required: false
+permissions:
+  contents: read
+concurrency:
+  group: stories
+jobs:
+  story:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          if [ "$ACAO" = "agora" ]; then python3 sistema/story.py --agora $ARQUIVOS; else python3 sistema/story.py --investigar; fi
+        env:
+          ACAO: ${{ inputs.acao }}
+          ARQUIVOS: ${{ inputs.arquivos }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
