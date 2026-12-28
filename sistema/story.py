@@ -5,8 +5,8 @@ import json, sys, time
 from publicar import gql, canais, CHAVE
 
 def investigar():
-    q = 'query($n:String!){__type(name:$n){name kind inputFields{name type{name kind ofType{name kind ofType{name kind}}}} enumValues{name}}}'
-    fila, vistos = ['CreatePostInput'], set()
+    q = 'query($n:String!){__type(name:$n){name kind inputFields{name type{name kind ofType{name kind ofType{name kind ofType{name kind}}}}} enumValues{name}}}'
+    fila, vistos = ['CreatePostInput', 'PostType', 'AssetInput', 'PostAssetInput', 'CreatePostAssetInput', 'ImageAssetInput', 'VideoAssetInput', 'ImageAsset'], set()
     while fila:
         n = fila.pop(0)
         if n in vistos: continue
