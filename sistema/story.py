@@ -2,7 +2,7 @@
 python sistema/story.py --investigar        -> so leitura: mostra os campos que a API aceita
 python sistema/story.py --agora a.jpg b.jpg -> publica na hora as artes da pasta stories/, na ordem"""
 import json, sys, time
-from publicar import gql, canais, CHAVE
+from publicar import gql, canais, criar_story, CHAVE, RAIZ
 
 def investigar():
     q = 'query($n:String!){__type(name:$n){name kind inputFields{name type{name kind ofType{name kind ofType{name kind ofType{name kind}}}}} enumValues{name}}}'
@@ -21,6 +21,16 @@ def investigar():
         print(n, '|', ', '.join(campos or [v['name'] for v in t.get('enumValues') or []]))
     print('Canais:', list(canais()))
 
+def agora(nomes):
+    artes = [RAIZ / 'stories' / n for n in nomes]
+    if not artes or not all(a.is_file() for a in artes): sys.exit(f'Artes nao encontradas em stories/: {nomes}')
+    canal, org = canais()['instagram']
+    for k, a in enumerate(artes):   # para no primeiro erro e nunca tenta de novo, pra nao postar repetido
+        if k: time.sleep(60)
+        print(a.name, '-> story enviado, post', criar_story(canal, org, a), flush=True)
+
 if __name__ == '__main__':
     if not CHAVE: sys.exit('Falta BUFFER_API_KEY')
     if sys.argv[1:] == ['--investigar']: investigar()
+    elif sys.argv[1:2] == ['--agora']: agora(sys.argv[2:])
+    else: sys.exit(__doc__)

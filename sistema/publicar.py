@@ -55,6 +55,15 @@ def texto(t, rede):
     if rede == 'youtube': return f'{t}\n\n📖 Dossiê do Universo, o ebook da Órbita: {b["link"]}' if b.get('link') else t
     return f'{t}\n\n{b["chamada_com_link" if b.get("link") else "chamada_sem_link"]}'
 
+def criar_story(canal, org, img, quando=None):
+    """story de imagem no Instagram: agendado (quando) ou na hora. Devolve o id do post."""
+    i = {'channelId': canal, 'schedulingType': 'automatic', 'assets': [{'image': {'id': enviar(pathlib.Path(img), org)}}], 'aiAssisted': True,
+         'metadata': {'instagram': {'type': 'story', 'shouldShareToFeed': False, 'isAiGenerated': True}},
+         **({'mode': 'customScheduled', 'dueAt': quando} if quando else {'mode': 'shareNow'})}
+    r = gql(CRIAR, i=i)['createPost']
+    if 'post' not in r: raise RuntimeError(r.get('message', str(r)))
+    return r['post']['id']
+
 def main():
     if not CHAVE or CHAVE.startswith(('AIza', 'AQ.')) or CHAVE == os.environ.get('GEMINI_API_KEY', '').strip():
         print('::warning::BUFFER_API_KEY vazia ou com a chave do Google. O video ficou pronto, mas nao foi pro Buffer.'); return 0
@@ -80,6 +89,12 @@ def main():
                 if 'post' not in r: raise RuntimeError(r.get('message', str(r)))
                 e['redes'][rede] = {'id': r['post']['id'], 'modo': 'rascunho' if RASCUNHO else 'agendado', 'quando': '' if RASCUNHO else quando}
                 (EST / f'{nome}.json').write_text(json.dumps(e, indent=2), 'utf-8'); print(nome, '->', rede, e['redes'][rede]['modo'], e['redes'][rede]['quando'])
+                if rede == 'instagram' and not RASCUNHO and CFG.get('story_diario'):
+                    try:   # aviso no story, 15 minutos depois do Reel; se falhar, o Reel segue normal
+                        h = (dt.datetime.fromisoformat(quando.replace('Z', '+00:00')) + dt.timedelta(minutes=15)).strftime('%Y-%m-%dT%H:%M:%SZ')
+                        e['redes'][rede]['story'] = {'id': criar_story(canal, org, RAIZ / CFG['story_diario'], h), 'quando': h}
+                        (EST / f'{nome}.json').write_text(json.dumps(e, indent=2), 'utf-8'); print(nome, '-> story', h)
+                    except Exception as x: print(f'::warning::{nome}: o story do dia nao foi agendado: {x}')
             except Exception as x: falhas += 1; print(f'::error::{nome} no {rede}: {x}')
     return bool(falhas)
 
