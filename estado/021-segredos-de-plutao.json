@@ -1,0 +1,27 @@
+{
+  "tag": "video-021-segredos-de-plutao",
+  "duracao": 65.479,
+  "voz": "gemini",
+  "curto": true,
+  "redes": {
+    "tiktok": {
+      "id": "6b3227df71989f39880b9215",
+      "modo": "agendado",
+      "quando": "2026-12-28T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b3227e2566862e1b5b9d068",
+      "modo": "agendado",
+      "quando": "2026-12-28T21:30:00Z",
+      "story": {
+        "id": "6b3227e31ba997d51638ffc9",
+        "quando": "2026-12-28T21:45:00Z"
+      }
+    },
+    "youtube": {
+      "id": "6b3227e35e47106afe59fe8f",
+      "modo": "agendado",
+      "quando": "2026-12-28T21:30:00Z"
+    }
+  }
+}
