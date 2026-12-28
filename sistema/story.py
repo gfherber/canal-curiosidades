@@ -29,8 +29,15 @@ def agora(nomes):
         if k: time.sleep(60)
         print(a.name, '-> story enviado, post', criar_story(canal, org, a), flush=True)
 
+def situacao(ids):
+    for i in ids:
+        try: print('SITUACAO', json.dumps(gql('query($i:PostInput!){post(input:$i){id status sentAt externalLink error{message}}}', i={'id': i}), ensure_ascii=False))
+        except Exception as x: print('SITUACAO', i, x)
+    t = gql('query($n:String!){__type(name:$n){fields{name}}}', n='Post')['__type']; print('Campos de Post:', [f['name'] for f in t['fields']])
+
 if __name__ == '__main__':
     if not CHAVE: sys.exit('Falta BUFFER_API_KEY')
     if sys.argv[1:] == ['--investigar']: investigar()
     elif sys.argv[1:2] == ['--agora']: agora(sys.argv[2:])
+    elif sys.argv[1:2] == ['--situacao']: situacao(sys.argv[2:])
     else: sys.exit(__doc__)

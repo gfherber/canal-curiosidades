@@ -3,11 +3,11 @@ on:
   workflow_dispatch:
     inputs:
       acao:
-        description: 'investigar (so leitura) ou agora (publica)'
+        description: 'investigar ou situacao (so leitura), ou agora (publica)'
         default: investigar
         required: true
       arquivos:
-        description: 'Artes da pasta stories/, na ordem, separadas por espaco'
+        description: 'Artes da pasta stories/, na ordem, separadas por espaco (ou ids, na situacao)'
         required: false
 permissions:
   contents: read
@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          if [ "$ACAO" = "agora" ]; then python3 sistema/story.py --agora $ARQUIVOS; else python3 sistema/story.py --investigar; fi
+          if [ "$ACAO" = "agora" ]; then python3 sistema/story.py --agora $ARQUIVOS; elif [ "$ACAO" = "situacao" ]; then python3 sistema/story.py --situacao $ARQUIVOS; else python3 sistema/story.py --investigar; fi
         env:
           ACAO: ${{ inputs.acao }}
           ARQUIVOS: ${{ inputs.arquivos }}
