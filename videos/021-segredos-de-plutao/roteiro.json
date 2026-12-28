@@ -1,0 +1,92 @@
+{
+  "titulo": "5 segredos de Plutão que a nave descobriu",
+  "arquivo": "segredos-de-plutao",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e animado, tom de quem conta segredos de um lugar distante e gelado pra um amigo, com pausa de suspense antes de cada número e voz mais baixa e misteriosa no número um."
+  },
+  "legenda": {
+    "cinco horas e meia": "5 horas e meia",
+    "dois terços": "2/3",
+    "duzentos e quarenta e oito anos": "248 anos",
+    "mil novecentos e trinta": "1930",
+    "um milhão": "1 milhão"
+  },
+  "impacto": "parada",
+  "curto": [
+    "hook",
+    "coracao",
+    "caronte",
+    "fim"
+  ],
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "Em Plutão, a luz do Sol leva cinco horas e meia pra chegar.",
+        "E isso nem é o mais estranho."
+      ]
+    },
+    {
+      "id": "tamanho",
+      "numero": "5",
+      "nome": "MENOR QUE A LUA",
+      "cor": "#ffc9a8",
+      "falas": [
+        "Número cinco: Plutão é pequeno.",
+        "Tem só uns dois terços do tamanho da nossa Lua."
+      ]
+    },
+    {
+      "id": "ceu",
+      "numero": "4",
+      "nome": "CÉU AZUL",
+      "cor": "#8ec5ff",
+      "falas": [
+        "Número quatro: o céu de Plutão é azul.",
+        "É uma névoa de fuligem fininha, que espalha a luz azul igual o nosso ar."
+      ]
+    },
+    {
+      "id": "coracao",
+      "numero": "3",
+      "nome": "O CORAÇÃO",
+      "cor": "#ff8fab",
+      "falas": [
+        "Número três: Plutão tem um coração gigante de gelo de nitrogênio.",
+        "Esse gelo sobe e desce devagar, igual uma lâmpada de lava.",
+        "Por isso, o chão ali tem menos de um milhão de anos."
+      ]
+    },
+    {
+      "id": "caronte",
+      "numero": "2",
+      "nome": "A LUA PARADA",
+      "cor": "#c8b6ff",
+      "falas": [
+        "Número dois: a lua Caronte tem metade do tamanho de Plutão.",
+        "Os dois mostram sempre a mesma cara um pro outro.",
+        "Então, pra quem tá do lado certo, Caronte fica parada no céu. Nunca nasce, nunca se põe."
+      ]
+    },
+    {
+      "id": "ano",
+      "numero": "1",
+      "nome": "O ANO SEM FIM",
+      "cor": "#9ef0d0",
+      "falas": [
+        "E o número um mexe com o tempo.",
+        "Plutão leva duzentos e quarenta e oito anos pra dar uma volta no Sol.",
+        "Foi descoberto em mil novecentos e trinta e ainda não deu nem meia volta."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Manda pra quem queria ver Caronte parada no céu.",
+        "Tem mais mundos gelados assim no Dossiê do Universo, nosso ebook. Tá no perfil."
+      ]
+    }
+  ]
+}
