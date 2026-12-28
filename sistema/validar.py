@@ -12,6 +12,17 @@ def validar(p):
     ids = [c['id'] for c in r['cenas']]
     if len(ids) != len(set(ids)): e.append('cenas com id repetido')
     if not o.get('tema'): e.append('post.json sem tema')
+    fim = ' '.join(r['cenas'][-1]['falas']).lower()
+    if not any(k in fim for k in ('segue', 'perfil')): e.append('a ultima cena precisa convidar pra seguir ou pro perfil')
+    if 'comenta o número' in fim: e.append('troque o "comenta o número" por um convite pra mandar pra alguem')
+    curto = r.get('curto')
+    if not curto: e.append('falta "curto" no roteiro.json (cenas da versao do Instagram)')
+    else:
+        if [i for i in ids if i in curto] != curto: e.append('"curto" tem cena que nao existe, repetida ou fora de ordem')
+        if curto[0] != ids[0] or curto[-1] != ids[-1]: e.append('"curto" precisa comecar no gancho e terminar na ultima cena')
+        m = sum(len(f.split()) for c in r['cenas'] if c['id'] in curto for f in c['falas'])
+        if not 85 <= m <= 130: e.append(f'"curto" com {m} palavras (o certo e de 85 a 130)')
+    if not any(k in o.get('instagram', {}).get('texto', '').lower() for k in ('segue', 'perfil')): e.append('instagram: a legenda precisa convidar pra seguir ou pro perfil')
     for rede, mx in (('youtube', 4500), ('tiktok', 2000), ('instagram', 2000)):
         t = o.get(rede, {}).get('texto', '')
         if not t or len(t) > mx: e.append(f'{rede}: texto vazio ou com mais de {mx} letras')

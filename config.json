@@ -3,5 +3,6 @@
   "redes": ["youtube", "tiktok", "instagram"],
   "horarios": ["18:30"],
   "fuso": "America/Sao_Paulo",
-  "videos_por_execucao": 3
+  "videos_por_execucao": 3,
+  "ebook": {"ativo": false, "link": "", "chamada": "📖 O ebook do canal está no link da bio."}
 }

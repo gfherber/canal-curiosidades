@@ -48,6 +48,11 @@ META = {
     'instagram': lambda p: {'type': 'reel', 'shouldShareToFeed': True, 'isAiGenerated': True}}
 CRIAR = 'mutation($i:CreatePostInput!){createPost(input:$i){__typename ... on PostActionSuccess{post{id}} ... on MutationError{message}}}'
 
+def texto(t):
+    """chamada do ebook na legenda: so entra com config.json > ebook > ativo = true e link preenchido"""
+    b = CFG.get('ebook', {})
+    return f'{t}\n\n{b["chamada"]}' if b.get('ativo') and b.get('link') and b.get('chamada') else t
+
 def main():
     if not CHAVE or CHAVE.startswith(('AIza', 'AQ.')) or CHAVE == os.environ.get('GEMINI_API_KEY', '').strip():
         print('::warning::BUFFER_API_KEY vazia ou com a chave do Google. O video ficou pronto, mas nao foi pro Buffer.'); return 0
@@ -57,15 +62,17 @@ def main():
     for nome, e in estados.items():
         faltam = [r for r in cs if r not in e['redes']]
         if not faltam: continue
-        post = json.loads((RAIZ / 'videos' / nome / 'post.json').read_text('utf-8')); tmp = pathlib.Path('/tmp') / (nome + '.mp4')
-        subprocess.run(['gh', 'release', 'download', e['tag'], '-p', '*.mp4', '-O', str(tmp), '--clobber'], check=True); ids = {}
+        post = json.loads((RAIZ / 'videos' / nome / 'post.json').read_text('utf-8')); ids = {}
         for rede in faltam:
             canal, org = cs[rede]
             try:
-                if org not in ids: ids[org] = enviar(tmp, org)
+                arq = nome + ('-curto' if rede == 'instagram' and e.get('curto') else '') + '.mp4'   # Instagram recebe a versao curta
+                if (arq, org) not in ids:
+                    subprocess.run(['gh', 'release', 'download', e['tag'], '-p', arq, '-D', '/tmp', '--clobber'], check=True)
+                    ids[arq, org] = enviar(pathlib.Path('/tmp') / arq, org)
                 quando = proximo(rede, estados)
-                i = {'channelId': canal, 'text': post[rede]['texto'], 'schedulingType': 'automatic', 'mode': 'addToQueue' if RASCUNHO else 'customScheduled',
-                     'assets': [{'video': {'id': ids[org]}}], 'metadata': {rede: META[rede](post[rede])}, 'aiAssisted': True}
+                i = {'channelId': canal, 'text': texto(post[rede]['texto']), 'schedulingType': 'automatic', 'mode': 'addToQueue' if RASCUNHO else 'customScheduled',
+                     'assets': [{'video': {'id': ids[arq, org]}}], 'metadata': {rede: META[rede](post[rede])}, 'aiAssisted': True}
                 i.update({'saveToDraft': True} if RASCUNHO else {'dueAt': quando})
                 r = gql(CRIAR, i=i)['createPost']
                 if 'post' not in r: raise RuntimeError(r.get('message', str(r)))
