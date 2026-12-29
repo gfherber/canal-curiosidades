@@ -1,0 +1,84 @@
+{
+  "titulo": "O visitante que veio de outra estrela",
+  "arquivo": "visitante-de-outra-estrela",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e animado, tom de quem conta um caso de mistério pra um amigo: começa intrigado, baixa a voz no mistério do empurrão, e fala com alívio e espanto quando chega a explicação."
+  },
+  "legenda": {
+    "dois mil e dezessete": "2017",
+    "quatrocentos metros": "400 metros",
+    "dez vezes": "10 vezes",
+    "oitenta e sete quilômetros por segundo": "87 km/s",
+    "dois mil e vinte e três": "2023"
+  },
+  "impacto": "veio o mistério",
+  "curto": [
+    "hook",
+    "descoberta",
+    "empurrao",
+    "hipotese",
+    "fim"
+  ],
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "Em dois mil e dezessete, um objeto de outra estrela passou pelo Sistema Solar.",
+        "E ninguém viu ele chegar."
+      ]
+    },
+    {
+      "id": "descoberta",
+      "falas": [
+        "Um telescópio no Havaí só achou ele quando já ia embora.",
+        "O nome, Oumuamua, quer dizer mensageiro de longe em havaiano."
+      ]
+    },
+    {
+      "id": "forma",
+      "falas": [
+        "Tinha até uns quatrocentos metros, umas dez vezes mais comprido que largo.",
+        "E girava dando cambalhota."
+      ]
+    },
+    {
+      "id": "velocidade",
+      "falas": [
+        "Perto do Sol, passou a uns oitenta e sete quilômetros por segundo.",
+        "Rápido demais pra ficar preso aqui."
+      ]
+    },
+    {
+      "id": "empurrao",
+      "falas": [
+        "Só que aí veio o mistério.",
+        "Ele acelerou um pouquinho, como se algo empurrasse.",
+        "Cometa faz isso soltando gás, mas ele não tinha cauda."
+      ]
+    },
+    {
+      "id": "hipotese",
+      "falas": [
+        "Em dois mil e vinte e três, cientistas propuseram uma resposta.",
+        "Na viagem, raios cósmicos teriam transformado parte do gelo dele em hidrogênio.",
+        "No calor do Sol, esse gás escapou sem deixar rastro e deu o empurrão."
+      ]
+    },
+    {
+      "id": "rumo",
+      "falas": [
+        "Hoje ele segue rumo à constelação de Pégaso.",
+        "E depois dele já vieram mais dois visitantes de outras estrelas."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Manda pra quem pegaria carona nele, e segue a Órbita.",
+        "Esse e outros mistérios estão no Dossiê do Universo, nosso ebook. Tá no perfil."
+      ]
+    }
+  ]
+}
