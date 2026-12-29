@@ -1,0 +1,27 @@
+{
+  "tag": "video-022-visitante-de-outra-estrela",
+  "duracao": 64.491,
+  "voz": "gemini",
+  "curto": true,
+  "redes": {
+    "tiktok": {
+      "id": "6b337815540cfa944395a937",
+      "modo": "agendado",
+      "quando": "2026-12-29T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b33781713c76ae062334bd7",
+      "modo": "agendado",
+      "quando": "2026-12-29T21:30:00Z",
+      "story": {
+        "id": "6b33781828d8733306f9eca1",
+        "quando": "2026-12-29T21:45:00Z"
+      }
+    },
+    "youtube": {
+      "id": "6b3378197cf40506c88dbe2c",
+      "modo": "agendado",
+      "quando": "2026-12-29T21:30:00Z"
+    }
+  }
+}
