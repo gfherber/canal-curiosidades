@@ -1,0 +1,55 @@
+{
+  "titulo": "Quanto tempo leva pra ir de carro até a Lua?",
+  "arquivo": "de-carro-pelo-espaco",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e animado, tom de quem está numa viagem de estrada com um amigo: curioso na pergunta, pausa de suspense antes de cada tempo de viagem e espanto crescente até a galáxia vizinha."
+  },
+  "legenda": {
+    "cem quilômetros": "100 km",
+    "cem quilômetros por hora": "100 km/h",
+    "trezentos e oitenta e quatro mil quilômetros": "384 mil km",
+    "cinco meses": "5 meses",
+    "dois mil e três": "2003",
+    "cinquenta e seis milhões de quilômetros": "56 milhões de km",
+    "sessenta e quatro anos": "64 anos",
+    "cento e cinquenta milhões de quilômetros": "150 milhões de km",
+    "dois mil cento e noventa e sete": "2197",
+    "quarenta e seis milhões de anos": "46 milhões de anos",
+    "dois milhões e meio de anos-luz": "2,5 milhões de anos-luz",
+    "vinte e sete trilhões de anos": "27 trilhões de anos",
+    "duas mil vezes": "2 mil vezes"
+  },
+  "impacto": "27 trilhões de anos",
+  "curto": ["hook", "lua", "sol", "andromeda", "fim"],
+  "cenas": [
+    {"id": "hook", "falas": [
+      "Imagina dirigir até a Lua a cem quilômetros por hora, sem parar nem pra dormir.",
+      "Quanto tempo você acha que leva?",
+      "Liga o hodômetro."]},
+    {"id": "espaco", "falas": [
+      "Primeiro, sair da Terra.",
+      "O espaço começa a uns cem quilômetros de altura.",
+      "De carro, uma hora."]},
+    {"id": "lua", "falas": [
+      "Agora a Lua, a uns trezentos e oitenta e quatro mil quilômetros.",
+      "Dirigindo dia e noite, você chegaria em mais de cinco meses."]},
+    {"id": "marte", "falas": [
+      "Em dois mil e três, Marte passou a uns cinquenta e seis milhões de quilômetros daqui.",
+      "De carro, uns sessenta e quatro anos. Uma vida inteira no volante."]},
+    {"id": "sol", "falas": [
+      "O Sol fica a uns cento e cinquenta milhões de quilômetros.",
+      "Quem saísse hoje chegaria lá pelo ano dois mil cento e noventa e sete."]},
+    {"id": "estrela", "falas": [
+      "E a estrela mais perto do Sol, a Próxima Centauri?",
+      "Uns quarenta e seis milhões de anos dirigindo."]},
+    {"id": "andromeda", "falas": [
+      "Agora a galáxia vizinha, Andrômeda, a dois milhões e meio de anos-luz.",
+      "De carro, uns vinte e sete trilhões de anos.",
+      "Quase duas mil vezes a idade do universo."]},
+    {"id": "fim", "falas": [
+      "Manda pra quem topa ser seu copiloto, e segue a Órbita.",
+      "Tem mais distâncias absurdas no Dossiê do Universo, nosso ebook. Tá no perfil."]}
+  ]
+}
