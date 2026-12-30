@@ -1,0 +1,22 @@
+{
+  "tag": "video-023-de-carro-pelo-espaco",
+  "duracao": 68.801,
+  "voz": "gemini",
+  "curto": true,
+  "redes": {
+    "tiktok": {
+      "id": "6b34cc99816c717eb790bc97",
+      "modo": "agendado",
+      "quando": "2026-12-30T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b34cc9bee76f8b08e65d0d0",
+      "modo": "agendado",
+      "quando": "2026-12-30T21:30:00Z",
+      "story": {
+        "id": "6b34cc9c929979eff7b37a6a",
+        "quando": "2026-12-30T21:45:00Z"
+      }
+    }
+  }
+}
