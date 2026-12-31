@@ -1,0 +1,22 @@
+{
+  "tag": "video-024-e-se-a-terra-parasse",
+  "duracao": 70.041,
+  "voz": "gemini",
+  "curto": true,
+  "redes": {
+    "tiktok": {
+      "id": "6b361c151ce30ac4b7616f34",
+      "modo": "agendado",
+      "quando": "2026-12-31T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b361c17bb0f54f22dc609aa",
+      "modo": "agendado",
+      "quando": "2026-12-31T21:30:00Z",
+      "story": {
+        "id": "6b361c175871fb99d5c5306c",
+        "quando": "2026-12-31T21:45:00Z"
+      }
+    }
+  }
+}
