@@ -1,0 +1,46 @@
+{
+  "titulo": "E se a Terra parasse de girar?",
+  "arquivo": "e-se-a-terra-parasse",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e animado, tom de quem conta um experimento mental maluco pra um amigo: curioso na pergunta, pausa curta de suspense antes de cada número e espanto crescente até o fim."
+  },
+  "legenda": {
+    "mil e seiscentos quilômetros por hora": "1.600 km/h",
+    "oito quilômetros": "8 km",
+    "um bilhão e quatrocentos milhões de anos": "1,4 bilhão de anos",
+    "dezoito horas": "18 horas",
+    "dois milésimos de segundo": "2 milésimos de segundo"
+  },
+  "impacto": "um ano inteiro",
+  "curto": ["hook", "giro", "dia", "mar", "fim"],
+  "cenas": [
+    {"id": "hook", "falas": [
+      "E se a Terra parasse de girar?",
+      "Agora mesmo, você está rodando junto com ela.",
+      "Mas a que velocidade?"]},
+    {"id": "giro", "falas": [
+      "No equador, o chão gira a mais de mil e seiscentos quilômetros por hora.",
+      "A gente não sente porque tudo gira junto: você, as casas e o ar."]},
+    {"id": "freio", "falas": [
+      "Se ela freasse de repente, o ar não pararia.",
+      "Ele seguiria correndo nessa velocidade, um vento mais forte que qualquer furacão."]},
+    {"id": "dia", "falas": [
+      "Agora imagina que ela parou bem devagar.",
+      "Sem girar, um dia duraria um ano inteiro.",
+      "Seis meses de sol, e seis meses de noite."]},
+    {"id": "mar", "falas": [
+      "E os oceanos?",
+      "Hoje, o giro estufa o mar uns oito quilômetros no equador.",
+      "Parada, a água escorreria pros polos.",
+      "Sobraria um continente gigante no meio e um oceano em cada polo."]},
+    {"id": "lua", "falas": [
+      "A Terra está mesmo freando, por causa das marés da Lua.",
+      "Há um bilhão e quatrocentos milhões de anos, um dia durava só umas dezoito horas.",
+      "Hoje, cada século deixa o dia quase dois milésimos de segundo mais longo."]},
+    {"id": "fim", "falas": [
+      "Manda pra quem acha o dia curto demais, e segue a Órbita.",
+      "Tem mais mundos girando estranho no Dossiê do Universo, nosso ebook. Tá no perfil."]}
+  ]
+}
