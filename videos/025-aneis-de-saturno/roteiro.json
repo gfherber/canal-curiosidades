@@ -1,0 +1,94 @@
+{
+  "titulo": "5 segredos dos anéis de Saturno",
+  "arquivo": "aneis-de-saturno",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e animado, tom de quem revela os segredos de um lugar famoso que todo mundo acha que conhece, com pausa de suspense antes de cada número e voz mais séria e baixa no número um."
+  },
+  "legenda": {
+    "duzentos e oitenta e dois mil": "282 mil",
+    "dez metros": "10 metros",
+    "dois mil e vinte e cinco": "2025",
+    "quinze anos": "15 anos",
+    "trezentos quilômetros": "300 km",
+    "cem milhões": "100 milhões"
+  },
+  "impacto": "chuva",
+  "curto": [
+    "hook",
+    "pan",
+    "chuva",
+    "fim"
+  ],
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "Saturno está perdendo os anéis. Agora mesmo.",
+        "E já dá pra calcular quanto tempo eles têm."
+      ]
+    },
+    {
+      "id": "finos",
+      "numero": "5",
+      "nome": "FINOS DEMAIS",
+      "cor": "#ffc46b",
+      "falas": [
+        "Número cinco: os anéis vão até duzentos e oitenta e dois mil quilômetros de Saturno.",
+        "Mas os principais têm uns dez metros de altura, um prédio de três andares."
+      ]
+    },
+    {
+      "id": "gelo",
+      "numero": "4",
+      "nome": "FEITOS DE GELO",
+      "cor": "#a8e4ff",
+      "falas": [
+        "Número quatro: não é uma peça só.",
+        "São bilhões de pedaços de gelo e rocha, de grãos de poeira a casas.",
+        "Alguns, do tamanho de montanhas."
+      ]
+    },
+    {
+      "id": "somem",
+      "numero": "3",
+      "nome": "ANÉIS INVISÍVEIS",
+      "cor": "#d2a6ff",
+      "falas": [
+        "Número três: às vezes, eles somem.",
+        "Em março de dois mil e vinte e cinco, a Terra viu os anéis de lado, e eles quase sumiram.",
+        "Acontece a cada uns quinze anos."
+      ]
+    },
+    {
+      "id": "pan",
+      "numero": "2",
+      "nome": "A LUA PASTEL",
+      "cor": "#ff9a76",
+      "falas": [
+        "Número dois: tem uma lua morando dentro dos anéis.",
+        "Pan mantém aberto um corredor de trezentos quilômetros.",
+        "Tem formato de pastel, talvez de poeira dos anéis grudada na cintura."
+      ]
+    },
+    {
+      "id": "chuva",
+      "numero": "1",
+      "nome": "CHUVA DE ANEL",
+      "cor": "#8ff0b4",
+      "falas": [
+        "O número um é o relógio dos anéis.",
+        "O gelo deles cai em Saturno como chuva, uma piscina olímpica a cada meia hora.",
+        "Pela conta da NASA, podem ter menos de cem milhões de anos de vida."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Manda pra quem quer ver esses anéis.",
+        "Tem mais planetas esquisitos no Dossiê do Universo, nosso ebook. Tá no perfil."
+      ]
+    }
+  ]
+}
