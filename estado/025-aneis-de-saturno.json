@@ -1,0 +1,22 @@
+{
+  "tag": "video-025-aneis-de-saturno",
+  "duracao": 64.91,
+  "voz": "gemini",
+  "curto": true,
+  "redes": {
+    "tiktok": {
+      "id": "6b376cdc5871fb99d5525b7b",
+      "modo": "agendado",
+      "quando": "2027-01-01T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b376cdd5871fb99d5525bfb",
+      "modo": "agendado",
+      "quando": "2027-01-01T21:30:00Z",
+      "story": {
+        "id": "6b376cde4ded4d9c91da98ed",
+        "quando": "2027-01-01T21:45:00Z"
+      }
+    }
+  }
+}
