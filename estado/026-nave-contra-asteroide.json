@@ -1,0 +1,22 @@
+{
+  "tag": "video-026-nave-contra-asteroide",
+  "duracao": 60.26,
+  "voz": "gemini",
+  "curto": true,
+  "redes": {
+    "tiktok": {
+      "id": "6b38be8057624d7ef73b718e",
+      "modo": "agendado",
+      "quando": "2027-01-02T21:30:00Z"
+    },
+    "instagram": {
+      "id": "6b38be8285d68a419cb01518",
+      "modo": "agendado",
+      "quando": "2027-01-02T21:30:00Z",
+      "story": {
+        "id": "6b38be8385d68a419cb01519",
+        "quando": "2027-01-02T21:45:00Z"
+      }
+    }
+  }
+}
