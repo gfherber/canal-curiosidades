@@ -1,0 +1,86 @@
+{
+  "titulo": "A nave que bateu num asteroide de propósito",
+  "arquivo": "nave-contra-asteroide",
+  "voz": {
+    "gemini": "Puck",
+    "kokoro": "pm_alex",
+    "estilo": "Narrador brasileiro jovem de TikTok de curiosidades. Português do Brasil, ritmo rápido e animado, contando uma história de missão espacial com clima de contagem regressiva, tensão antes da batida e voz vibrante na revelação do resultado."
+  },
+  "legenda": {
+    "dois mil e vinte e dois": "2022",
+    "dois mil e vinte e seis": "2026",
+    "cento e sessenta metros": "160 metros",
+    "onze horas e cinquenta e cinco minutos": "11h55",
+    "onze horas e vinte e três minutos": "11h23",
+    "vinte e dois mil quilômetros por hora": "22 mil km/h",
+    "vinte e seis de setembro": "26 de setembro",
+    "dez mil quilômetros": "10 mil km",
+    "Trinta e dois minutos": "32 minutos",
+    "dez meses": "10 meses",
+    "uns dez": "uns 10"
+  },
+  "impacto": "bateu",
+  "curto": [
+    "hook",
+    "alvo",
+    "impacto",
+    "resultado",
+    "fim"
+  ],
+  "cenas": [
+    {
+      "id": "hook",
+      "falas": [
+        "Em dois mil e vinte e dois, a gente jogou uma nave contra um asteroide.",
+        "De propósito.",
+        "E deu pra medir quanto ele saiu do caminho."
+      ]
+    },
+    {
+      "id": "alvo",
+      "falas": [
+        "O alvo era Dimorphos, uma pedra de uns cento e sessenta metros girando em volta de um asteroide maior.",
+        "Uma volta levava onze horas e cinquenta e cinco minutos.",
+        "Nenhum dos dois ameaça a Terra."
+      ]
+    },
+    {
+      "id": "viagem",
+      "falas": [
+        "A nave DART voou dez meses até lá.",
+        "No fim, mirou sozinha, a mais de vinte e dois mil quilômetros por hora.",
+        "E a câmera mandou fotos até o último segundo."
+      ]
+    },
+    {
+      "id": "impacto",
+      "falas": [
+        "No dia vinte e seis de setembro, a nave bateu.",
+        "O asteroide ganhou uma cauda de mais de dez mil quilômetros."
+      ]
+    },
+    {
+      "id": "resultado",
+      "falas": [
+        "Aí os telescópios cronometraram a nova volta.",
+        "Onze horas e vinte e três minutos.",
+        "Trinta e dois minutos a menos. A NASA esperava uns dez."
+      ]
+    },
+    {
+      "id": "hera",
+      "falas": [
+        "E a história não acabou.",
+        "Em dois mil e vinte e seis, a sonda europeia Hera chegou lá.",
+        "E fotografou a cratera enorme que a batida deixou."
+      ]
+    },
+    {
+      "id": "fim",
+      "falas": [
+        "Manda pra quem acha que asteroide não tem jeito.",
+        "Tem mais histórias assim no Dossiê do Universo, nosso ebook. Tá no perfil."
+      ]
+    }
+  ]
+}
