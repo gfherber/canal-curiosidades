@@ -43,7 +43,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add estado
+          python sistema/montar_site.py || echo "::warning::O site nao foi atualizado."
+          git add estado site/dados.json
           git diff --cached --quiet && exit 0
           git commit -m "Atualiza o andamento dos videos"
           git pull --rebase origin main

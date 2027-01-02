@@ -48,9 +48,10 @@ META = {
     'instagram': lambda p: {'type': 'reel', 'shouldShareToFeed': True, 'isAiGenerated': True}}
 CRIAR = 'mutation($i:CreatePostInput!){createPost(input:$i){__typename ... on PostActionSuccess{post{id}} ... on MutationError{message}}}'
 
-def texto(t, rede):
-    """chamada do ebook na legenda. Sem link em config.json, so diz que ele esta no perfil; no YouTube, so entra com link."""
-    b = CFG.get('ebook', {})
+def texto(t, rede, n):
+    """chamadas do fim da legenda: o site (com o numero do video) e o ebook. No YouTube so entra o que tem link."""
+    st, b = CFG.get('site', {}), CFG.get('ebook', {})
+    if st.get('ativo'): t += f'\n\n🪐 O que não coube no vídeo: {st["link"]}/#{n}' if rede == 'youtube' else '\n\n' + st['chamada'].format(n=n)
     if not b.get('ativo'): return t
     if rede == 'youtube': return f'{t}\n\n📖 Dossiê do Universo, o ebook da Órbita: {b["link"]}' if b.get('link') else t
     return f'{t}\n\n{b["chamada_com_link" if b.get("link") else "chamada_sem_link"]}'
@@ -82,7 +83,7 @@ def main():
                     subprocess.run(['gh', 'release', 'download', e['tag'], '-p', arq, '-D', '/tmp', '--clobber'], check=True)
                     ids[arq, org] = enviar(pathlib.Path('/tmp') / arq, org)
                 quando = proximo(rede, estados)
-                i = {'channelId': canal, 'text': texto(post[rede]['texto'], rede), 'schedulingType': 'automatic', 'mode': 'addToQueue' if RASCUNHO else 'customScheduled',
+                i = {'channelId': canal, 'text': texto(post[rede]['texto'], rede, int(nome[:3])), 'schedulingType': 'automatic', 'mode': 'addToQueue' if RASCUNHO else 'customScheduled',
                      'assets': [{'video': {'id': ids[arq, org]}}], 'metadata': {rede: META[rede](post[rede])}, 'aiAssisted': True}
                 i.update({'saveToDraft': True} if RASCUNHO else {'dueAt': quando})
                 r = gql(CRIAR, i=i)['createPost']

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Órbita Curiosa</title>
+<meta name="claude:search" content="Página de link na bio do canal de curiosidades do espaço Órbita Curiosa. A pessoa digita o número ou o assunto do vídeo que viu, lê uma curiosidade extra e vê produtos do mesmo tema com link de loja. Tem também o ebook Dossiê do Universo e a lista de todos os vídeos. Visual azul-noite com planetas coloridos e amarelo.">
+<meta name="description" content="Viu um vídeo da Órbita Curiosa? Digita o número ou o assunto e descobre o que não coube nele.">
+<meta name="theme-color" content="#1a1854">
+<link rel="icon" href="img/perfil.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&display=swap">
+<style>
+:root{--bg:#1a1854;--deep:#110f3b;--up:#2b2677;--ink:#fff;--soft:#c9c6f2;--sol:#ffd23f;--coral:#ff6f5b;--creme:#fff3d6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px;scroll-behavior:smooth}
+body{margin:0;color-scheme:dark;background:var(--bg);color:var(--ink);font:500 16px/1.5 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:900;line-height:1.08;margin:0;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(26px,5vw,38px)}
+p{margin:0}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;overflow:hidden;background:radial-gradient(90% 70% at 70% 45%,#3a3192,var(--bg) 75%)}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .w{position:relative;padding-top:20px;padding-bottom:clamp(210px,46vw,300px)}
+.nav{display:flex;align-items:center;gap:12px;font-weight:800}
+.nav img{width:44px;height:44px;border-radius:50%}
+.nav span{flex:1}
+.nav a{min-height:44px;display:flex;align-items:center;text-decoration:none;font-size:14px;font-weight:700}
+.nav a:hover{text-decoration:underline}
+h1{font-size:clamp(38px,9vw,64px);margin-top:clamp(28px,6vw,60px);max-width:10ch}
+.lead{color:var(--soft);font-size:17px;max-width:34ch;margin:12px 0 20px}
+.num{display:flex;gap:8px;max-width:340px}
+.num input{flex:1;height:60px;border:0;border-radius:16px;background:#fff;color:#1a1854;font:900 26px Montserrat,sans-serif;padding:0 18px}
+.num input::placeholder{color:#8a87b8;font-weight:700;font-size:18px}
+.num button{height:60px;border:0;border-radius:16px;background:var(--sol);color:#1a1854;font:800 17px Montserrat,sans-serif;padding:0 24px;cursor:pointer}
+.num button:hover{background:#ffe07a}
+.msg a{display:block;padding:7px 0;color:#fff;max-width:36ch}
+.msg{min-height:24px;margin-top:10px;font-weight:700;color:var(--sol)}
+@keyframes boia{50%{transform:translateY(-10px)}}
+.gira{animation:boia 7s ease-in-out infinite}
+@media(min-width:760px){.hero .w{padding-bottom:90px}}
+</style>
+<header class="hero">
+  <svg id="ceu" aria-hidden="true"></svg>
+  <div class="w">
+    <nav class="nav"><img src="img/perfil.svg" alt=""><span>Órbita Curiosa</span>
+      <a href="https://www.instagram.com/aorbitacuriosabr/" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@aorbitacuriosabr" rel="noopener">TikTok</a></nav>
+    <h1>Qual vídeo você viu?</h1>
+    <p class="lead">Digita o número ou o assunto e descobre o que não coube nele.</p>
+    <form class="num" id="busca"><input id="n" type="search" enterkeyhint="go" autocomplete="off" maxlength="40" placeholder="21 ou Plutão" aria-label="Número ou assunto do vídeo"><button>Abrir</button></form>
+    <p class="msg" id="msg" role="status"></p>
+  </div>
+</header>
+
+<style>
+.ficha{background:var(--creme);color:#1d1a4d;padding:clamp(32px,6vw,60px) 0}
+.topo{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+.astro{width:clamp(84px,18vw,132px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:clamp(34px,8vw,54px);color:#1a1854;background:radial-gradient(circle at 32% 28%,#ffffffb0,#fff0 46%),radial-gradient(circle at 68% 76%,#1a185440,#1a185400 60%),var(--c)}
+.topo small{font-size:14px;font-weight:700;color:#5d5996}
+.bonus{list-style:none;margin:26px 0 34px;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.bonus li{background:#fff;border-radius:18px;padding:18px 20px;font-size:17px;font-weight:700;line-height:1.4}
+.ficha h3{font-size:20px;margin-bottom:14px}
+.ps{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.p{display:flex;flex-direction:column;background:#fff;color:#1d1a4d;border-radius:20px;overflow:hidden;text-decoration:none}
+.p img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.p div{padding:14px 16px 16px;display:flex;flex-direction:column;gap:5px;flex:1}
+.p b{font-weight:800;line-height:1.25}
+.p span{font-size:14px;color:#56528a;line-height:1.4}
+.p strong{font-size:22px;font-weight:900;margin-top:auto;padding-top:6px}
+.p i{font-style:normal;background:var(--coral);color:#1d1038;font-weight:800;text-align:center;border-radius:12px;padding:11px;margin-top:6px}
+.p:hover i{background:#ff8b7a}
+@media(max-width:560px){.p{display:grid;grid-template-columns:118px 1fr}.p img{height:100%;aspect-ratio:auto}}
+</style>
+<section class="ficha" id="ficha" aria-live="polite"><div class="w" id="f"></div></section>
+
+<style>
+.eb{background:var(--deep);padding:clamp(36px,6vw,64px) 0}
+.eb .w{display:grid;grid-template-columns:clamp(120px,30vw,230px) 1fr;gap:clamp(20px,5vw,56px);align-items:center}
+.eb img{border-radius:12px;transform:rotate(-4deg);box-shadow:0 18px 40px #0008}
+.eb p{color:var(--soft);margin:12px 0 18px;max-width:44ch}
+.bt{display:inline-block;background:var(--sol);color:#1a1854;border-radius:14px;padding:14px 22px;font-weight:800;text-decoration:none}
+.bt.off{background:none;color:var(--sol);border:2px solid var(--sol)}
+</style>
+<section class="eb"><div class="w">
+  <img src="img/ebook.webp" alt="Capa do ebook Dossiê do Universo" width="420" height="628">
+  <div><h2>Dossiê do Universo</h2><p>O ebook da Órbita: 32 arquivos do espaço que parecem mentira.</p><span id="eb"></span></div>
+</div></section>
+
+<style>
+.lista{padding:clamp(36px,6vw,64px) 0}
+.vs{display:grid;gap:4px 24px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));margin-top:20px}
+.vs a{display:grid;grid-template-columns:46px 1fr;gap:14px;align-items:center;padding:9px 0;text-decoration:none;font-weight:700;line-height:1.3}
+.vs a:hover span{text-decoration:underline}
+.vs em{font-style:normal;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#1a1854;background:radial-gradient(circle at 32% 28%,#ffffffa0,#fff0 46%),var(--c)}
+.loja{background:var(--up);padding:clamp(36px,6vw,64px) 0}
+.chips{display:flex;gap:8px;overflow-x:auto;margin:18px 0;scrollbar-width:none}
+.chips button{flex:none;min-height:44px;padding:0 18px;border-radius:99px;border:0;background:#1a1854;color:#fff;font:700 15px Montserrat,sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--sol);color:#1a1854}
+footer{background:var(--deep);padding:28px 0 40px;font-size:14px;color:var(--soft)}
+footer p+p{margin-top:8px}
+</style>
+<section class="lista"><div class="w"><h2>Todos os vídeos</h2><div class="vs" id="vs"></div></div></section>
+<section class="loja"><div class="w"><h2>Lojinha do espaço</h2><div class="chips" id="chips" role="group" aria-label="Temas"></div><div class="ps" id="ps"></div></div></section>
+<footer><div class="w">
+  <p>Os links de produtos são de afiliado: se você comprar por eles, a Órbita pode ganhar uma comissão, sem custo a mais pra você.</p>
+  <p id="visto"></p>
+  <p>Os vídeos têm narração e animação feitas com ajuda de inteligência artificial.</p>
+</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>/^https:\/\//.test(u||'')?esc(u):'#';
+const norm=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
+const brl=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+let D,V=[],tema='Tudo';
+
+// céu do topo: estrelas, órbitas e planetas da marca
+const ceu=()=>{
+  const s=$('#ceu'),w=s.clientWidth,h=s.clientHeight,big=w>=760;
+  const cx=big?w*.74:w*.6,cy=big?h*.54:h-130,r=big?Math.min(150,h*.25):78;
+  let a=7;const rnd=()=>(a=a*16807%2147483647)/2147483647;
+  let o='<defs>'+[['co','#ffb08a','#ff6f5b','#b8405a'],['az','#a5e6ff','#4fc3f7','#2b7fc4'],['am','#fff0a8','#ffd23f','#d99a1c'],['li','#d3b8ff','#a477ff','#6a43c9']]
+    .map(([i,x,y,z])=>`<radialGradient id="${i}" cx=".34" cy=".3" r=".8"><stop stop-color="${x}"/><stop offset=".5" stop-color="${y}"/><stop offset="1" stop-color="${z}"/></radialGradient>`).join('')+'</defs>';
+  for(let i=0;i<90;i++)o+=`<circle cx="${rnd()*w}" cy="${rnd()*h}" r="${.5+rnd()*1.5}" fill="#fff" opacity="${.25+rnd()*.6}"/>`;
+  for(const k of[2,2.9])o+=`<ellipse cx="${cx}" cy="${cy}" rx="${r*k}" ry="${r*k*.42}" fill="none" stroke="#fff" opacity=".22" transform="rotate(-14 ${cx} ${cy})"/>`;
+  const an=(l)=>`<path d="M${cx-r*1.62} ${cy}A${r*1.62} ${r*.48} 0 0 ${l} ${cx+r*1.62} ${cy}" fill="none" stroke="#fff3d6" stroke-width="${r*.17}" stroke-linecap="round" transform="rotate(-20 ${cx} ${cy})"/>`;
+  o+=`<g class="gira">${an(1)}<circle cx="${cx}" cy="${cy}" r="${r}" fill="url(#co)"/>${an(0)}</g>`;
+  for(const[x,y,q,f]of[[-1.75,-.5,.3,'az'],[1.9,-.9,.17,'am'],[-1.2,1.1,.14,'li'],[2.3,.55,.22,'li']])o+=`<circle cx="${cx+x*r}" cy="${cy+y*r}" r="${q*r}" fill="url(#${f})"/>`;
+  s.innerHTML=o;
+};
+const ro=new ResizeObserver(ceu);ro.observe($('#ceu'));
+
+const card=k=>{const p=D.produtos[k];return p?`<a class="p" href="${url(p.link)}" rel="sponsored noopener" target="_blank"><img src="${esc(p.imagem)}" alt="" loading="lazy"><div><b>${esc(p.nome)}</b><span>${esc(p.texto)}</span><strong>${esc(brl(p.preco))}</strong><i>Ver na ${esc(p.loja)}</i></div></a>`:''};
+const abre=(id,rola)=>{
+  const v=V.find(x=>x.id===id);if(!v)return false;
+  $('#f').innerHTML=`<div class="topo"><div class="astro" style="--c:${esc(v.cor)}">${v.id}</div><div><small>${v===V[0]?'Vídeo mais novo':'Vídeo '+v.id}</small><h2>${esc(v.titulo)}</h2></div></div>
+   <ul class="bonus" aria-label="O que não coube no vídeo">${v.bonus.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>
+   <h3>Pra quem curtiu esse vídeo</h3><div class="ps">${v.produtos.map(card).join('')}</div>`;
+  if(rola)$('#ficha').scrollIntoView();
+  return true;
+};
+const loja=()=>{
+  const T=['Tudo',...new Set(Object.values(D.produtos).map(p=>p.tema))];
+  $('#chips').innerHTML=T.map(t=>`<button type="button" aria-pressed="${t===tema}" data-t="${esc(t)}">${esc(t)}</button>`).join('');
+  $('#ps').innerHTML=Object.keys(D.produtos).filter(k=>tema==='Tudo'||D.produtos[k].tema===tema).map(card).join('');
+};
+const rota=rola=>abre(+location.hash.slice(1),rola);
+
+$('#busca').addEventListener('submit',e=>{
+  e.preventDefault();const q=norm($('#n').value);let n=/^(video )?#?\d+$/.test(q)?+q.replace(/\D/g,''):0;
+  if(!q){$('#msg').textContent='Digita o número ou o assunto do vídeo.';return}
+  if(!n){
+    const re=new RegExp('\\b'+q.replace(/[^a-z0-9 ]/g,''));
+    const noTitulo=V.filter(v=>re.test(norm(v.titulo))),a=noTitulo.length?noTitulo:V.filter(v=>re.test(norm(v.busca)));
+    if(!a.length){$('#msg').textContent='Não achei vídeo sobre isso. Tenta outra palavra, como Lua ou Marte.';return}
+    if(a.length>1){$('#msg').innerHTML='Achei mais de um:'+a.slice(0,5).map(v=>`<a href="#${v.id}">${v.id}. ${esc(v.titulo)}</a>`).join('');return}
+    n=a[0].id;
+  }
+  if(!V.some(v=>v.id===n)){$('#msg').textContent=`Não achei o vídeo ${n}. Os números vão de 1 a ${V[0].id}.`;return}
+  $('#msg').textContent='';$('#n').blur();
+  if(location.hash==='#'+n)abre(n,true);else location.hash=n;
+});
+addEventListener('hashchange',()=>rota(true));
+$('#vs').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.hash===location.hash){e.preventDefault();rota(true)}});
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('button');if(b){tema=b.dataset.t;loja()}});
+
+fetch('dados.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  D=d;V=d.videos.filter(v=>!v.sai||new Date(v.sai)<=new Date()).sort((a,b)=>b.id-a.id);
+  $('#vs').innerHTML=V.map(v=>`<a href="#${v.id}"><em style="--c:${esc(v.cor)}">${v.id}</em><span>${esc(v.titulo)}</span></a>`).join('');
+  $('#eb').innerHTML=/^https:/.test(d.ebook.link)?`<a class="bt" href="${url(d.ebook.link)}" rel="noopener" target="_blank">Quero o ebook</a>`:'<span class="bt off">Em breve</span>';
+  const dt=Object.values(d.produtos).map(p=>p.visto).sort()[0].split('-').reverse().join('/');
+  $('#visto').textContent=`Preços vistos em ${dt}. Podem mudar: confere sempre na loja.`;
+  loja();if(!rota(false))abre(V[0].id,false);
+}).catch(()=>{$('#f').innerHTML='<h2>Não consegui carregar os vídeos</h2><p>Recarrega a página pra tentar de novo.</p>'});
+}
+</script>
+</body>
+</html>
